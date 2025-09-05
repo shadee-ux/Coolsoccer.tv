@@ -1,0 +1,1228 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <title>Cool Soccer Tv - Streaming and TV Schedule, Live Football Scores, Fixtures, Tables, Results, News, Video Highlights</title>
+  <meta name="keywords" content="soccer, football, soccer on tv, football on tv, live soccer, live football, soccer scores, football scores, soccer news, football news, soccer videos, football videos, watch football, watch soccer, soccer fixtures, football fixtures, soccer tables, football tables, soccer results, football results">
+  <meta name="description" content="Live Soccer TV - Football TV Schedule, Official Live Streams, Live Soccer Scores, Fixtures, Tables, Results, News, Pubs and Video Highlights"><!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-N5G4PRR');</script><!-- End Google Tag Manager -->
+  <link rel="canonical" href="https://www.livesoccertv.com/">
+  <link rel="alternate" hreflang="x-default" href="https://www.livesoccertv.com/">
+  <link rel="alternate" hreflang="en" href="https://www.livesoccertv.com/">
+  <link rel="alternate" hreflang="es" href="https://www.livesoccertv.com/es/">
+  <link rel="alternate" hreflang="fr" href="https://www.livesoccertv.com/fr/">
+  <link rel="alternate" hreflang="pt" href="https://www.livesoccertv.com/pt/">
+  <link rel="alternate" hreflang="de" href="https://www.livesoccertv.com/de/">
+  <link rel="alternate" hreflang="id" href="https://www.livesoccertv.com/id/">
+  <link rel="alternate" hreflang="it" href="https://www.livesoccertv.com/it/">
+  <link rel="alternate" hreflang="nl" href="https://www.livesoccertv.com/nl/">
+  <link rel="alternate" hreflang="ru" href="https://www.livesoccertv.com/ru/">
+  <link rel="alternate" hreflang="tr" href="https://www.livesoccertv.com/tr/">
+  <link rel="alternate" hreflang="pl" href="https://www.livesoccertv.com/pl/">
+  <link rel="alternate" hreflang="cs" href="https://www.livesoccertv.com/cs/">
+  <link rel="alternate" hreflang="sr" href="https://www.livesoccertv.com/sr/">
+  <link rel="apple-touch-icon" sizes="180x180" href="https://cdn.livesoccertv.com/m/css/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="https://cdn.livesoccertv.com/favicon-32x32.png" sizes="32x32">
+  <link rel="icon" type="image/png" href="https://cdn.livesoccertv.com/favicon-16x16.png" sizes="16x16">
+  <link rel="manifest" href="https://www.livesoccertv.com/manifest.json">
+  <link rel="mask-icon" href="https://cdn.livesoccertv.com/safari-pinned-tab.svg" color="#d21013">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js"></script>
+  <script data-cfasync="false" type="text/javascript">var gam = 'sngl';console.log('GAM: ' + gam);var matchPage=false;window.googletag = window.googletag || { cmd: [] };var additionalGptAdSlotIds = [];if (gam == 'lstv' && window.innerWidth >= 769) { // lstv desktop  googletag.cmd.push(function () {    googletag.defineSlot('/1240265/LSTV-Header', [[980, 90], [970, 90], [970, 250], [980, 120]], 'div-gpt-ad-1702265542488-0').addService(googletag.pubads());    googletag.defineSlot('/1240265/LSTV-Right-Col-1', [[300, 250], [300, 360], [300, 600], [336, 280]], 'div-gpt-ad-1702265283156-0').addService(googletag.pubads());    googletag.defineSlot('/1240265/LSTV-Right-Col-2', [[300, 250], [250, 250], [336, 280]], 'div-gpt-ad-1702265222728-0').addService(googletag.pubads());    googletag.defineSlot('/1240265/LSTV-Right-Col-3', [[300, 250], [250, 250], [336, 280]], 'div-gpt-ad-1702265143756-0').addService(googletag.pubads());    if (matchPage) {      googletag.defineSlot('/1240265/LSTV-Match-1', [[300, 600], [400, 300], [300, 385], [336, 280], [300, 250], [300, 360], [320, 480]], 'div-gpt-ad-1702266629877-0').addService(googletag.pubads());          }  });    window.snigelPubConf = {    "adengine": {      "additionalGptAdSlotIds": ["div-gpt-ad-1702265542488-0", "div-gpt-ad-1702265283156-0", "div-gpt-ad-1702265222728-0", "div-gpt-ad-1702265143756-0", "div-gpt-ad-1702266629877-0", "div-gpt-ad-1702266629877-0"]    }  };  } else if (gam == 'lstv' && window.innerWidth < 769 && matchPage) { // lstv matchPage mobile  googletag.cmd.push(function () {    googletag.defineSlot('/1240265/LSTV-Match-1', [[300, 600], [400, 300], [300, 385], [336, 280], [300, 250], [300, 360], [320, 480]], 'div-gpt-ad-1702266629877-0').addService(googletag.pubads());  });  window.snigelPubConf = {    "adengine": {      "additionalGptAdSlotIds": ["div-gpt-ad-1702266629877-0"]    }  };} else if (gam == 'sngl' && window.innerWidth >= 769) { // snigel desktop  googletag.cmd.push(function () {    googletag.defineSlot('/1240265/LSTV-Header', [[980, 90], [970, 90], [970, 250], [980, 120]], 'div-gpt-ad-1702265542488-0').addService(googletag.pubads());  });  window.snigelPubConf = {    "adengine": {      "activeAdUnits": ["LSTV_300x600_ROS", "LSTV_ROS_336x280", "NativePlayer_RR", "video_player"],      "additionalGptAdSlotIds": ["div-gpt-ad-1702265542488-0"]    }  };} else { // else snigel mobile or any other option  window.snigelPubConf = {    "adengine": {      "activeAdUnits": []    }  };}var snigelScript = document.createElement('script');snigelScript.src = 'https://cdn.snigelweb.com/adengine/livesoccertv.com/loader.js';snigelScript.async = false;snigelScript.setAttribute('data-cfasync', 'false');document.head.appendChild(snigelScript);</script>
+  <script language="JavaScript" src="https://cdn.livesoccertv.com/scripts.js?a=68" onload="document.addEventListener('DOMContentLoaded', function () { updateListings(1, 1); });"></script>
+  <link href="https://cdn.livesoccertv.com/styles.css?v=190" rel="stylesheet" type="text/css">
+  <meta property="og:image" content="//cdn.livesoccertv.com/images/logo.gif">
+ </head>
+ <body>
+  <div class="lstv-grid">
+   <!-- Google Tag Manager (noscript) -->
+   <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N5G4PRR" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+   </noscript><!-- End Google Tag Manager (noscript) -->
+   <header>
+    <div class="topheader"> 
+     <div class="topheader-item">
+      <div class="header-flex"> 
+       <div class="header-item"> <a href="//www.livesoccertv.com" title="Live Soccer TV" class="logo"><script type="text/javascript" style="display:none">//<![CDATA[window.__mirage2 = {petok:"GmOj0_zOvQcTpW2FPl5MQOUDWn_PBzhU1uDniiC.W38-1800-0.0.1.1"};//]]></script><script type="text/javascript" src="https://ajax.cloudflare.com/cdn-cgi/scripts/04b3eb47/cloudflare-static/mirage2.min.js"></script><img width="116" height="55" alt="Live Soccer TV" data-cfsrc="https://cdn.livesoccertv.com/images/logo55.png" style="display:none;visibility:hidden;">
+         <noscript>
+          <img src="https://cdn.livesoccertv.com/images/logo55.png" width="116" height="55" alt="Live Soccer TV">
+         </noscript></a> 
+       </div> 
+       <script language="javascript">	$(function(){				var s_type = 'instant';		var lang = 'en';		var iso = 'mw';		$(".search").keyup(function() {			var searchid = $(this).val();			var posturl = (lang === 'en') ? "/include/autocomplete.php" : `/${lang}/include/autocomplete.php`;			if (searchid != '' && searchid.length > 2) {								var fullUrl = posturl + "?search=" + encodeURIComponent(searchid) + "&s_type=" + encodeURIComponent(s_type) + "&lang=" + encodeURIComponent(lang) + "&iso=" + encodeURIComponent(iso);				$.ajax({					type: "GET",					url: fullUrl,					cache: true,					success: function(html) {						$("#sresult").html(html).show();					}				});			}			return false;		});		jQuery("#sresult").on("click", function(e) {			var $clicked = $(e.target);			var $name = $clicked.find('.name').html();			var decoded = $("<div/>").html($name).text();			$('#searchid').val(decoded);		});		jQuery(document).on("click", function(e) {			var $clicked = $(e.target);			if (! $clicked.hasClass("search")) {				jQuery("#sresult").fadeOut();			}		});		$('#searchid').click(function() {			jQuery("#sresult").fadeIn();		});	});	</script> 
+       <div class="header-item search-box"> 
+        <div id="search-modal" class="modal"> 
+         <div class="modal-content"> 
+          <form name="searchform" class="searchform" method="post" action="/search/" lang="en" onsubmit="if (this.searchid.value.length < 3) {return false;}"> 
+           <input type="text" class="search" id="searchid" name="searchid" autocomplete="off" placeholder="Search for league, team, channel..."> 
+           <input type="submit" value="" class="ssubmit" alt="Submit"> <span class="visually-hidden">Search</span> <span class="search-close">×</span> 
+          </form> 
+          <div id="sresult"></div> 
+         </div> 
+        </div>
+       </div>
+       <div id="modal-overlay"></div> 
+       <div class="header-item lang-desktop"> <span class="icon globe" style="padding:2px 20px 0 0;"></span> 
+        <ul class="lang"> 
+         <li class="l-en"><span>English ▾</span> 
+          <ul> 
+           <li><a href="/es/" onclick="changeLanguage('es');return false;">Español</a></li>
+           <li><a href="/fr/" onclick="changeLanguage('fr');return false;">Français</a></li>
+           <li><a href="/pt/" onclick="changeLanguage('pt');return false;">Português</a></li>
+           <li><a href="/de/" onclick="changeLanguage('de');return false;">Deutsch</a></li>
+           <li><a href="/id/" onclick="changeLanguage('id');return false;">Bahasa Indonesia</a></li>
+           <li><a href="/it/" onclick="changeLanguage('it');return false;">Italiano</a></li>
+           <li><a href="/nl/" onclick="changeLanguage('nl');return false;">Nederlands</a></li>
+           <li><a href="/ru/" onclick="changeLanguage('ru');return false;">Русский</a></li>
+           <li><a href="/tr/" onclick="changeLanguage('tr');return false;">Türkçe</a></li>
+           <li><a href="/pl/" onclick="changeLanguage('pl');return false;">Polski</a></li>
+           <li><a href="/cs/" onclick="changeLanguage('cs');return false;">Čeština</a></li>
+           <li><a href="/sr/" onclick="changeLanguage('sr');return false;">Srpski</a></li> 
+          </ul> </li> 
+        </ul> 
+       </div>
+      </div> <!-- flex-box -->
+     </div>
+     <div class="topheader-item"></div>
+     <script language="javascript">function setCookie2(cname, cvalue, exdays) {    var d = new Date();    d.setTime(d.getTime() + (exdays*24*60*60*1000));    var expires = "expires="+d.toUTCString();    document.cookie = cname + "=" + cvalue + "; " + expires + "; domain=.livesoccertv.com; path=/";//    document.cookie = cname + "=" + cvalue + "; " + expires;} </script>
+     <div class="topheader-item search-mobile"> 
+      <div id="search-icon" class="icon search-mobile"></div>
+     </div>
+     <script>document.addEventListener("DOMContentLoaded", function() {    	// Top search function begin ----------------	const searchIcon = document.getElementById("search-icon");    const searchModal = document.getElementById("search-modal");    const modalContent = document.querySelector(".modal-content");    const searchInput = document.getElementById("searchid");    const closeButton = document.querySelector(".search-close");	const searchForm = document.querySelector(".search-box");	    searchIcon.addEventListener("click", function() {        searchModal.style.display = "block";		searchForm.style.display = "inline-block";        searchInput.focus(); // Set focus to the input element		    });    closeButton.addEventListener("click", function() {        searchModal.style.display = "none";    });    modalContent.addEventListener("click", function(event) {        event.stopPropagation(); // Prevent clicks within the modal from closing it    });    searchModal.addEventListener("click", function(event) {        // Close the modal when clicking outside the search box        if (event.target === searchModal) {            searchModal.style.display = "none";        }    });		// // Top search function end ---------------------		// Dropdown calendar begin ----------------	const calOpen = document.getElementById("cal-open");	const calModal = document.getElementById("cal-modal");	const calClose = document.querySelector(".close-button");    if (calOpen) {        calOpen.addEventListener("click", function() {            if (calModal) {                calModal.style.display = "block";		            }        });    }    if (calModal) {        calModal.addEventListener("click", function(event) {            if (event.target === calModal) {                calModal.style.display = "none";            }        });    }    if (calClose) {        calClose.addEventListener("click", function() {            if (calModal) {                calModal.style.display = "none";            }        });    }	// Dropdown calendar end ------------------});</script>
+     <div class="topheader-item">
+      <a href="https://itunes.apple.com/us/app/live-soccer-tv-official-multi/id874726939?mt=8" onclick="dataLayer.push({'event': 'custom_click','event_category': 'App','event_label': 'iOS','link_position': 'Header'});" target="_blank"> 
+       <div class="icon appstore"></div> <img width="135" height="40" border="0" alt="Live Soccer TV App for iOS" class="appstore-desktop" data-cfsrc="//cdn.livesoccertv.com/images/icons/appstore40.png" style="display:none;visibility:hidden;">
+       <noscript>
+        <img src="//cdn.livesoccertv.com/images/icons/appstore40.png" width="135" height="40" border="0" alt="Live Soccer TV App for iOS" class="appstore-desktop">
+       </noscript></a>
+     </div>
+     <div class="topheader-item">
+      <a href="https://play.google.com/store/apps/details?id=com.livesoccertv&amp;paramLiveSoccerTV.TB" onclick="dataLayer.push({'event': 'custom_click','event_category': 'App','event_label': 'Android','link_position': 'Header'});" target="_blank"> 
+       <div class="icon googleplay"></div> <img width="135" height="40" border="0" alt="Live Soccer TV App for Android" class="googleplay-desktop" data-cfsrc="//cdn.livesoccertv.com/images/icons/googleplay40.png" style="display:none;visibility:hidden;">
+       <noscript>
+        <img src="//cdn.livesoccertv.com/images/icons/googleplay40.png" width="135" height="40" border="0" alt="Live Soccer TV App for Android" class="googleplay-desktop">
+       </noscript></a>
+     </div>
+    </div> <!-- //topheader -->
+    <div style="font-size:12px;text-align:center;padding:1px;border-bottom:1px solid #ccc;" class="hide-desktop">
+     ADVERTISEMENT
+    </div>
+    <div class="mobile-ad-container">
+     <ins class="adsbygoogle" style="display:block;min-height:280px;" data-ad-client="ca-pub-5993370252466225" data-ad-slot="9663532564" data-ad-format="auto" data-full-width-responsive="true"></ins>
+     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+    <div style="min-height:280px;" class="desktop-ad-container">
+     <script> if (window.innerWidth >= 769) { document.write("<div id='div-gpt-ad-1702265542488-0' style='min-width: 970px; min-height: 90px; padding-bottom:10px; text-align:center;'><script>googletag.cmd.push(function() { googletag.display('div-gpt-ad-1702265542488-0'); });<\/script></div>"); } </script>
+    </div>
+    <div style="border-bottom:5px solid #069;" class="hide-desktop"></div>
+    <div id="menu-container" class="menu-container"> <!-- for sticky header --> 
+     <ul class="menu">
+      <li class="bottom-menu matches"><a href="/schedules/">Matches</a> 
+       <div class="dropdown" id="matchesmenu"> 
+        <h5>Upcoming Schedules</h5> 
+        <ul class="col-2"> 
+         <li><a href="/schedules/" title="Today's Football Schedules">Today</a></li> 
+         <li><a href="/schedules/2025-09-06/" title="Tomorrow's Football Schedules">Tomorrow</a></li> 
+         <li><a href="/schedules/2025-09-06/" title="Football Schedules for Saturday">Saturday</a></li> 
+         <li><a href="/schedules/2025-09-07/" title="Football Schedules for Sunday">Sunday</a></li> 
+        </ul> 
+        <h5>Pick a Day</h5> 
+        <div id="header_cal"> 
+         <script type="text/javascript">                var todaydate=new Date()            var curmonth=todaydate.getMonth()+1 //get current month (1-12)            var curyear=todaydate.getFullYear() //get current year            document.write(buildCal(curmonth, curyear, "simple_cal", "month", "daysofweek", "days", 0, "header_cal", "en"));            </script> 
+        </div> 
+       </div></li>
+      <li class="bottom-menu leagues"><a href="/competitions/" class="disable-link">Leagues</a> 
+       <div class="dropdown"> 
+        <h5>Europe</h5>
+        <ul>
+         <li><a href="/competitions/international/uefa-champions-league/" class="flag europe" title="Champions League">Champions League</a></li>
+         <li><a href="/competitions/international/uefa-europa-league/" class="flag europe" title="Europa League">Europa League</a></li>
+         <li><a href="/competitions/international/uefa-europa-conference-league/" class="flag europe" title="Conference League">Conference League</a></li>
+         <li><a href="/competitions/england/premier-league/" class="flag england" title="England - Premier League">Premier League</a></li>
+         <li><a href="/competitions/spain/primera-division/" class="flag spain" title="Spain - La Liga">La Liga</a></li>
+         <li><a href="/competitions/italy/serie-a/" class="flag italy" title="Italy - Serie A">Serie A</a></li>
+         <li><a href="/competitions/germany/bundesliga/" class="flag germany" title="Germany - Bundesliga">Bundesliga</a></li>
+         <li><a href="/competitions/france/ligue-1/" class="flag france" title="France - Ligue 1">Ligue 1</a></li>
+         <li><a href="/competitions/portugal/liga-sagres/" class="flag portugal" title="Portugal - Primeira Liga">Primeira Liga</a></li>
+         <li><a href="/competitions/italy/coppa-italia/" class="flag italy" title="Italy - Coppa Italia">Coppa Italia</a></li>
+        </ul>
+        <h5>Other Competitions</h5>
+        <ul>
+         <li><a href="/competitions/international/world-cup-qualifying/" class="flag world" title="World Cup Qualifying">World Cup Qualifying</a></li>
+         <li><a href="/competitions/international/fifa-u-20-world-cup/" class="flag world" title="FIFA U-20 World Cup">FIFA U-20 World Cup</a></li>
+        </ul> 
+        <div class="bottomLine"> 
+         <p><a href="/competitions/" title="All Other Competitions">All Competitions</a></p> 
+        </div> 
+       </div></li>
+      <li class="bottom-menu teams"><a href="#" class="disable-link">Teams</a> 
+       <div class="dropdown"> 
+        <h5>Europe</h5>
+        <ul>
+         <li><a href="/teams/england/arsenal/" class="flag england" title="Arsenal FC">Arsenal</a></li>
+         <li><a href="/teams/england/chelsea/" class="flag england" title="Chelsea FC">Chelsea</a></li>
+         <li><a href="/teams/england/liverpool/" class="flag england" title="Liverpool FC">Liverpool</a></li>
+         <li><a href="/teams/england/manchester-city/" class="flag england" title="Manchester City FC">Manchester City</a></li>
+         <li><a href="/teams/england/manchester-united/" class="flag england" title="Manchester United FC">Manchester United</a></li>
+         <li><a href="/teams/england/tottenham-hotspur/" class="flag england" title="Tottenham Hotspur FC">Tottenham Hotspur</a></li>
+         <li><a href="/teams/england/everton/" class="flag england" title="Everton FC">Everton</a></li>
+         <li><a href="/teams/spain/barcelona/" class="flag spain" title="FC Barcelona">Barcelona</a></li>
+         <li><a href="/teams/spain/real-madrid/" class="flag spain" title="Real Madrid">Real Madrid</a></li>
+         <li><a href="/teams/spain/atletico-madrid/" class="flag spain" title="Club Atlético de Madrid">Atlético Madrid</a></li>
+         <li><a href="/teams/italy/juventus/" class="flag italy" title="Juventus F.C.">Juventus</a></li>
+         <li><a href="/teams/italy/inter-milan/" class="flag italy" title="FC Internazionale Milano">Inter Milan</a></li>
+         <li><a href="/teams/italy/ac-milan/" class="flag italy" title="AC Milan">AC Milan</a></li>
+         <li><a href="/teams/italy/napoli/" class="flag italy" title="SSC Napoli">Napoli</a></li>
+         <li><a href="/teams/portugal/benfica-lisbon/" class="flag portugal" title="SL Benfica">Benfica</a></li>
+         <li><a href="/teams/portugal/fc-porto/" class="flag portugal" title="FC Porto">Porto</a></li>
+         <li><a href="/teams/germany/bayern-munchen/" class="flag germany" title="FC Bayern München">Bayern München</a></li>
+         <li><a href="/teams/germany/borussia-dortmund/" class="flag germany" title="BV Borussia 09 Dortmund">Borussia Dortmund</a></li>
+         <li><a href="/teams/france/psg/" class="flag france" title="Paris Saint-Germain FC">Paris Saint-Germain</a></li>
+         <li><a href="/teams/turkey/fenerbahce-sk/" class="flag turkey" title="Fenerbahçe SK">Fenerbahçe</a></li>
+         <li><a href="/teams/saudi-arabia/al-nasr/" class="flag saudi-arabia" title="Al Nassr FC">Al Nassr</a></li>
+        </ul> 
+        <br>&nbsp; 
+       </div></li>
+      <li class="bottom-menu channels"><a href="/channels/" class="disable-link">Channels</a> 
+       <div class="dropdown"> 
+        <div id="provider"></div> 
+        <h5><span class="flag malawi">Malawi</span></h5>
+        <ul>
+         <li><a href="/channels/azam-sports-2-hd/" class="flag dot" title="Azam Sports 2 HD">Azam Sports 2 HD</a></li>
+         <li><a href="/channels/azam-sports-4-hd/" class="flag dot" title="Azam Sports 4 HD">Azam Sports 4 HD</a></li>
+         <li><a href="/channels/azam-sports-hd-tanzania/" class="flag dot" title="Azam Sports HD">Azam Sports HD</a></li>
+         <li><a href="/channels/dstv-now/" class="flag dot" title="DStv Now">DStv Now</a></li>
+         <li><a href="/channels/espn-atlantic/" class="flag dot" title="ESPN Africa">ESPN Africa</a></li>
+         <li><a href="/channels/espn2-africa/" class="flag dot" title="ESPN2 Africa">ESPN2 Africa</a></li>
+         <li><a href="/channels/mbc-malawi/" class="flag dot" title="MBC">MBC</a></li>
+         <li><a href="/channels/supersport-ott-2/" class="flag dot" title="SuperSport OTT 2">SS OTT 2</a></li>
+         <li><a href="/channels/startimes-app/" class="flag dot" title="StarTimes App">StarTimes App</a></li>
+         <li><a href="/channels/supersport-action-africa/" class="flag dot" title="SuperSport Action Africa">SuperSport Action Afr…</a></li>
+         <li><a href="/channels/supersport-blitz-roa/" class="flag dot" title="SuperSport Blitz ROA">SuperSport Blitz ROA</a></li>
+         <li><a href="/channels/supersport-football-plus-roa/" class="flag dot" title="SuperSport Football Plus ROA">SuperSport Football P…</a></li>
+         <li><a href="/channels/supersport-gotv-football/" class="flag dot" title="SuperSport GOtv Football">SuperSport GOtv Footb…</a></li>
+         <li><a href="/channels/supersport-gotv-laliga/" class="flag dot" title="SuperSport GOtv LaLiga">SuperSport GOtv LaLig…</a></li>
+         <li><a href="/channels/supersport-grandstand-roa/" class="flag dot" title="Supersport Grandstand ROA">Supersport Grandstand…</a></li>
+         <li><a href="/channels/supersport-laliga-roa/" class="flag dot" title="SuperSport Laliga ROA">SuperSport Laliga ROA</a></li>
+         <li><a href="/channels/supersport-maximo/" class="flag dot" title="SuperSport MaXimo 1">SuperSport MaXimo 1</a></li>
+         <li><a href="/channels/supersport-maximo-2/" class="flag dot" title="SuperSport MaXimo 2">SuperSport MaXimo 2</a></li>
+         <li><a href="/channels/supersport-maximo-3/" class="flag dot" title="SuperSport MáXimo 3">SuperSport MáXimo 3</a></li>
+         <li><a href="/channels/supersport-ott-3/" class="flag dot" title="SuperSport OTT 3">SuperSport OTT 3</a></li>
+         <li><a href="/channels/supersport-ott-4/" class="flag dot" title="SuperSport OTT 4">SuperSport OTT 4</a></li>
+         <li><a href="/channels/supersport-ott-5/" class="flag dot" title="SuperSport OTT 5">SuperSport OTT 5</a></li>
+         <li><a href="/channels/supersport-ott-6/" class="flag dot" title="SuperSport OTT 6">SuperSport OTT 6</a></li>
+         <li><a href="/channels/supersport-ott-7/" class="flag dot" title="SuperSport OTT 7">SuperSport OTT 7</a></li>
+         <li><a href="/channels/supersport-ott-8/" class="flag dot" title="SuperSport OTT 8">SuperSport OTT 8</a></li>
+         <li><a href="/channels/supersport-premier-league-roa/" class="flag dot" title="SuperSport Premier League ROA">SuperSport Premier Le…</a></li>
+         <li><a href="/channels/supersport-variety-roa/" class="flag dot" title="SuperSport Variety">SuperSport Variety</a></li>
+         <li><a href="/channels/w-sport/" class="flag dot" title="W-Sport">W-Sport</a></li>
+         <li><a href="/channels/zbc-2-tanzania/" class="flag dot" title="ZBC 2 Tanzania">ZBC 2 Tanzania</a></li>
+        </ul> 
+        <h5>
+         <div class="flag united-kingdom">
+          UK &amp; Ireland
+         </div></h5> 
+        <ul> 
+         <li><a href="/channels/sky-sports-1/" class="flag dot" title="Sky Sports 1">Sky Sports 1</a></li> 
+         <li><a href="/channels/sky-sports-2/" class="flag dot" title="Sky Sports 2">Sky Sports 2</a></li> 
+         <li><a href="/channels/bt-sport-1-uk/" class="flag dot" title="BT Sport 1">BT Sport 1</a></li> 
+         <li><a href="/channels/bt-sport-2-uk/" class="flag dot" title="BT Sport 2">BT Sport 2</a></li> 
+         <li><a href="/channels/espn-uk/" class="flag dot" title="ESPN UK">ESPN UK</a></li> 
+         <li><a href="/channels/setanta-ireland/" class="flag dot" title="Setanta Sports Irealand">Setanta Ireland</a></li> 
+        </ul> 
+        <h5>
+         <div class="flag usa">
+          USA
+         </div></h5> 
+        <ul> 
+         <li><a href="/channels/bein-sport-1-usa/" class="flag dot" title="beIN Sport USA">beIN Sport 1</a></li> 
+         <li><a href="/channels/bein-sport-2-usa/" class="flag dot" title="beIN Sport en Espanol">beIN Sport ñ</a></li> 
+         <li><a href="/channels/espn-3/" class="flag dot" title="ESPN 3">ESPN 3</a></li> 
+         <li><a href="/channels/espn-deportes/" class="flag dot" title="ESPN Deportes">ESPN Deportes</a></li> 
+         <li><a href="/channels/fox-sports-1-usa/" class="flag dot" title="Fox Sports 1 USA">Fox Sports 1</a></li> 
+         <li><a href="/channels/fox-sports-2-usa/" class="flag dot" title="Fox Sports 2 USA">Fox Sports 2</a></li> 
+         <li><a href="/channels/fox-deportes/" class="flag dot" title="Fox Deportes">Fox Deportes</a></li> 
+         <li><a href="/channels/fox-soccer-tv/" class="flag dot" title="FoxSoccer.TV">Fox Soccer 2 Go</a></li> 
+         <li><a href="/channels/nbc-sports/" class="flag dot" title="NBC Sports Network">NBC Sports Network</a></li> 
+         <li><a href="/channels/univision/" class="flag dot" title="Univision">Univision</a></li> 
+         <li><a href="/channels/univision-deportes-usa/" class="flag dot" title="Univision Deportes">Univision Deportes</a></li> 
+         <li><a href="/channels/gol-tv/" class="flag dot" title="Gol TV">Gol TV</a></li> 
+        </ul> 
+        <div class="bottomLine"> 
+         <p><a href="/channels/" title="All Football Channels">All Channels</a></p> 
+        </div> 
+       </div></li>
+      <li class="bottom-menu news"><a href="/news/">News</a></li>
+     </ul> 
+     <div id="competitions_bar"> 
+      <ul> 
+       <li><a href="/competitions/international/uefa-champions-league/" class="flag champions" title="Champions L.">Champions L.</a></li>
+       <li><a href="/competitions/international/uefa-europa-league/" class="flag europa" title="UEL">UEL</a></li>
+       <li><a href="/competitions/international/uefa-europa-conference-league/" class="flag europe" title="UECL">UECL</a></li>
+       <li><a href="/competitions/international/world-cup-qualifying/" class="flag world" title="WC Qualifying">WC Qualifying</a></li>
+       <li><a href="/competitions/international/fifa-u-20-world-cup/" class="flag world" title="U-20 WC">U-20 WC</a></li>
+       <li><a href="/competitions/england/premier-league/" class="flag england" title="England - EPL">EPL</a></li>
+       <li><a href="/competitions/spain/primera-division/" class="flag spain" title="Spain - La Liga">La Liga</a></li>
+       <li><a href="/competitions/italy/serie-a/" class="flag italy" title="Italy - Serie A">Serie A</a></li>
+       <li><a href="/competitions/germany/bundesliga/" class="flag germany" title="Germany - Bundesliga">Bundesliga</a></li>
+       <li><a href="/competitions/france/ligue-1/" class="flag france" title="France - Ligue 1">Ligue 1</a></li>
+       <li><a href="/competitions/portugal/liga-sagres/" class="flag portugal" title="Portugal - Primeira L.">Primeira L</a></li>
+       <li><a href="/competitions/italy/coppa-italia/" class="flag italy" title="Italy - Coppa Italia">Coppa Itali</a></li> 
+      </ul> 
+     </div> <!-- competitions_bar --> 
+    </div> <!-- // menu-container -->
+   </header>
+   <main>
+    <div class="daily"> <a href="/schedules/2025-09-04/" title="Sep  4">
+      <div class="daily-item chevron previous"></div>Sep 4</a> 
+     <div class="daily-item daily-item-title"> 
+      <h1 title="Live Football on TV and Online: Friday, Sep 5" id="cal-open"> Friday, Sep 5 </h1>
+      <div class="down"></div> 
+     </div> <a href="/schedules/2025-09-06/" title="Sep  6">Sep 6
+      <div class="daily-item chevron next"></div></a> 
+     <div id="cal-modal" class="modal"> 
+      <div class="modal-content"> 
+       <div class="close-button">
+        ×
+       </div> 
+       <div id="schedules_cal"> 
+        <script type="text/javascript">    			var todaydate=new Date()			var curmonth=todaydate.getMonth()+1 //get current month (1-12)			var curyear=todaydate.getFullYear() //get current year			document.write(buildCal(curmonth ,curyear, "simple_cal", "month", "daysofweek", "days", 0, "schedules_cal", "en"));			</script> 
+       </div> 
+      </div> 
+     </div>
+     <div id="modal-overlay"></div> 
+    </div> <!-- /daily --> 
+    <div class="weekdays"> <!--[if IE 7 ]> <table><tr> <![endif]--> 
+     <ul>
+      <!--[if !IE 7]-->
+      <li><a href="/schedules/2025-09-03/" title="Wednesday, September  3">Wed<br><span class="date">Sep 3</span></a></li><!--[endif]--><!--[if IE 7 ]><td align='center'><a href="/schedules/2025-09-03/">Wed<br>9/3</a></td><![endif]--><!--[if !IE 7]-->
+      <li><a href="/schedules/2025-09-04/" title="Thursday, September  4">Thu<br><span class="date">Sep 4</span></a></li><!--[endif]--><!--[if IE 7 ]><td align='center'><a href="/schedules/2025-09-04/">Thu<br>9/4</a></td><![endif]--><!--[if !IE 7]-->
+      <li class="current"><a href="/schedules/2025-09-05/" title="Friday, September  5">Fri<br><span class="date">Sep 5</span></a></li><!--[endif]--><!--[if IE 7 ]><td align='center'><a href="/schedules/2025-09-05/">Fri<br>9/5</a></td><![endif]--><!--[if !IE 7]-->
+      <li><a href="/schedules/2025-09-06/" title="Saturday, September  6">Sat<br><span class="date">Sep 6</span></a></li><!--[endif]--><!--[if IE 7 ]><td align='center'><a href="/schedules/2025-09-06/">Sat<br>9/6</a></td><![endif]--><!--[if !IE 7]-->
+      <li><a href="/schedules/2025-09-07/" title="Sunday, September  7">Sun<br><span class="date">Sep 7</span></a></li><!--[endif]--><!--[if IE 7 ]><td align='center'><a href="/schedules/2025-09-07/">Sun<br>9/7</a></td><![endif]--><!--[if !IE 7]-->
+      <li><a href="/schedules/2025-09-08/" title="Monday, September  8">Mon<br><span class="date">Sep 8</span></a></li><!--[endif]--><!--[if IE 7 ]><td align='center'><a href="/schedules/2025-09-08/">Mon<br>9/8</a></td><![endif]--><!--[if !IE 7]-->
+      <li><a href="/schedules/2025-09-09/" title="Tuesday, September  9">Tue<br><span class="date">Sep 9</span></a></li><!--[endif]--><!--[if IE 7 ]><td align='center'><a href="/schedules/2025-09-09/">Tue<br>9/9</a></td><![endif]--> <!--[if IE 7 ]> </tr></table> <![endif]--> <!--[if !IE 7]--> 
+      <li class="clickable calendar"><a href="">&nbsp;</a> 
+       <div class="calHolder calCol calLeft"> 
+        <div id="schedules_cal"> 
+         <script type="text/javascript">                            var todaydate=new Date()                        var curmonth=todaydate.getMonth()+1 //get current month (1-12)                        var curyear=todaydate.getFullYear() //get current year                        document.write(buildCal(curmonth ,curyear, "simple_cal", "month", "daysofweek", "days", 0, "schedules_cal", "en"));                        </script> 
+        </div> 
+       </div> </li> <!--[endif]--> 
+     </ul> 
+    </div> 
+    <script language="javascript">function submit_prefs() {	document.getElementById("prefs").submit(); //form submission}</script> 
+    <div id="_live" class="r_tab_content r_active"> 
+     <div class="blue_prefs" style="width:100%;float:left;padding:3px 0 0 0;"> 
+      <form name="prefs" method="post" id="prefs" action="/" style="float:left;"> <span class="pref"><span class="tiny bold" style="padding:0 3px;width:14px;height:14px;border-radius:7px;color:#666;line-height:14px;text-align:center;background:#ddd;" title="Uncheck to hide results and match events for 24 hours after match end.">?</span> <label for="scores" title="Uncheck to hide results and match events for 24 hours after match end.">Show scores:</label><input type="checkbox" name="scores" value="on" checked class="chk" onchange="this.form.submit();"></span> 
+       <input type="hidden" name="live" value="repeat"> <span class="pref"><label for="matchorder" title="Order matches by competition, or chronologically by kick-off time.">Order by:</label>&nbsp; <label for="competition" title="Group matches by competition, then order chronologically.">League</label><input name="matchorder" type="radio" value="competition" checked class="chk" onchange="this.form.submit();"> <label for="time" title="Sort matches chronologically, regardless of competition.">Time</label><input name="matchorder" type="radio" value="time" class="chk" onchange="this.form.submit();"> </span> 
+      </form> 
+     </div> 
+     <table width="100%" cellspacing="0" cellpadding="0" class="schedules"> 
+      <tbody>
+       <tr class="drow">
+        <td colspan="3" class="dcellhome hide-mobile"><a href="/schedules/2025-09-05/" title="Live Streaming and TV Schedules for Friday,  5 September">Friday, 5 September</a> </td>
+       </tr> 
+       <tr class="sortable_comp" id="18" rank="100">
+        <td colspan="3" class="r_comprow"> <a href="/competitions/international/world-cup-qualifying/" class="flag eurl">&nbsp;</a> <span class="flag world">World Cup Qualifying</span> </td>
+       </tr> 
+       <tr id="5376484" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell ft" title="Match ended">Live</span>
+          <div id="exp5376484" class="expand-events">
+           <span class="rbutton blueb clickable" onclick="loadEvents('5376484','203','200','2025-09-04 19:30:00','schedule')" title="Match events">+</span>
+          </div> <span class="timecell"><span id="ko5376484" title="Match ended" class="ts ft" dv="1757028600000" df="H:MM">19:30</span></span><span id="t5376484" class="inprogress" title="Full Time"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/bolivia-vs-colombia/1qyx#5376484" title="Colombia vs Bolivia" id="g5376484">Colombia 
+          <score>
+           3 - 0
+          </score> Bolivia</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>, <a href="/channels/sport-tv3/" title="Sport TV3" class="">Sport TV3</a>, <a href="/channels/sportbox-russia/" title="Sportbox.ru" class="">Sportbox.ru</a>, <a href="/channels/sport-tv-live/" title="Sport TV Multiscreen" class="">Sport TV Multiscreen</a>, <a href="/channels/silk-sport-hd-2-georgia/" title="Silk Sport HD 2" class="">Silk Sport HD 2</a>
+         </div></td> 
+       </tr> 
+       <tr id="5376485" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell ft" title="Match ended">Live</span>
+          <div id="exp5376485" class="expand-events">
+           <span class="rbutton blueb clickable" onclick="loadEvents('5376485','205','204','2025-09-04 19:30:00','schedule')" title="Match events">+</span>
+          </div> <span class="timecell"><span id="ko5376485" title="Match ended" class="ts ft" dv="1757028600000" df="H:MM">19:30</span></span><span id="t5376485" class="inprogress" title="Full Time"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/ecuador-vs-paraguay/1suq#5376485" title="Paraguay vs Ecuador" id="g5376485">Paraguay 
+          <score>
+           0 - 0
+          </score> Ecuador</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>, <a href="/channels/sportbox-russia/" title="Sportbox.ru" class="">Sportbox.ru</a>, <a href="/channels/canal-plus-sport-online-poland/" title="Canal+" class="">Canal+</a>, <a href="/channels/match-tv-football-3-russia/" title="Match! Football 3" class="">Match! Football 3</a>, <a href="/channels/movistar-plus-spain/" title="Movistar+" class="">Movistar+</a>
+         </div></td> 
+       </tr> 
+       <tr id="5376486" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell ft" title="Match ended">Live</span>
+          <div id="exp5376486" class="expand-events">
+           <span class="rbutton blueb clickable" onclick="loadEvents('5376486','207','206','2025-09-04 19:30:00','schedule')" title="Match events">+</span>
+          </div> <span class="timecell"><span id="ko5376486" title="Match ended" class="ts ft" dv="1757028600000" df="H:MM">19:30</span></span><span id="t5376486" class="inprogress" title="Full Time"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/peru-vs-uruguay/1u4i#5376486" title="Uruguay vs Peru" id="g5376486">Uruguay 
+          <score>
+           3 - 0
+          </score> Peru</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>, <a href="/channels/sport-1-israel/" title="Sport 1" class="">Sport 1</a>, <a href="/channels/sport-tv-live/" title="Sport TV Multiscreen" class="">Sport TV Multiscreen</a>, <a href="/channels/eleven-sports-poland/" title="Eleven Sports 2 Poland" class="">Eleven Sports 2 Poland</a>, <a href="/channels/canal-plus-sport-online-poland/" title="Canal+" class="">Canal+</a>
+         </div></td> 
+       </tr> 
+       <tr id="5376483" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell ft" title="Match ended">Live</span>
+          <div id="exp5376483" class="expand-events">
+           <span class="rbutton blueb clickable" onclick="loadEvents('5376483','199','208','2025-09-04 19:30:00','schedule')" title="Match events">+</span>
+          </div> <span class="timecell"><span id="ko5376483" title="Match ended" class="ts ft" dv="1757028600000" df="H:MM">19:30</span></span><span id="t5376483" class="inprogress" title="Full Time"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/argentina-vs-venezuela/1s84#5376483" title="Argentina vs Venezuela" class="topmatch" id="g5376483">Argentina 
+          <score>
+           3 - 0
+          </score> Venezuela</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/startimes-app/" title="StarTimes App" class="homech">StarTimes App</a>, <a href="/channels/startimes-world-football/" title="Startimes World Football" class="">Startimes World Football</a>, <a href="/channels/sporty-tv-st/" title="Sporty TV" class="">Sporty TV</a>, <a href="/channels/startime-mania/" title="Startimes Mania" class="">Startimes Mania</a>, <a href="/channels/sport-tv2/" title="Sport TV2" class="">Sport TV2</a>
+         </div></td> 
+       </tr> 
+       <tr id="5376487" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell ft" title="Match ended">Live</span>
+          <div id="exp5376487" class="expand-events">
+           <span class="rbutton blueb clickable" onclick="loadEvents('5376487','201','202','2025-09-04 20:30:00','schedule')" title="Match events">+</span>
+          </div> <span class="timecell"><span id="ko5376487" title="Match ended" class="ts ft" dv="1757032200000" df="H:MM">20:30</span></span><span id="t5376487" class="inprogress" title="Full Time"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/brazil-vs-chile/1qyw#5376487" title="Brazil vs Chile" class="topmatch" id="g5376487">Brazil 
+          <score>
+           3 - 0
+          </score> Chile</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/startimes-app/" title="StarTimes App" class="homech">StarTimes App</a>, <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>, <a href="/channels/startimes-sports-premium-hd/" title="Startimes Sports Premium" class="">Startimes Sports Premium</a>, <a href="/channels/startime-mania/" title="Startimes Mania" class="">Startimes Mania</a>, <a href="/channels/sport-tv1/" title="Sport TV1" class="">Sport TV1</a>
+         </div></td> 
+       </tr> 
+       <tr id="5376469" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell ft" title="Match ended">Live</span>
+          <div id="exp5376469" class="expand-events">
+           <span class="rbutton blueb clickable" onclick="loadEvents('5376469','169','167','2025-09-04 22:00:00','schedule')" title="Match events">+</span>
+          </div> <span class="timecell"><span id="ko5376469" title="Match ended" class="ts ft" dv="1757037600000" df="H:MM">22:00</span></span><span id="t5376469" class="inprogress" title="Full Time"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/el-salvador-vs-guatemala/17td#5376469" title="Guatemala vs El Salvador" id="g5376469">Guatemala 
+          <score>
+           0 - 1
+          </score> El Salvador</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/youtube/" title="YouTube" class="homech">YouTube</a>, <a href="/channels/concacaf-tv/" title="CONCACAF GO" class="homech">CONCACAF GO</a>, <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>, <a href="/channels/cbs-sports-network/" title="CBS Sports Network" class="">CBS Sports Network</a>, <a href="/channels/paramountplus/" title="Paramount+" class="">Paramount+</a>
+         </div></td> 
+       </tr> 
+       <tr id="4773741" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell ft" title="Match ended">Live</span>
+          <div id="exp4773741" class="expand-events">
+           <span class="rbutton blueb clickable" onclick="loadEvents('4773741','213','13','2025-09-05 08:00:00','schedule')" title="Match events">+</span>
+          </div> <span class="timecell"><span id="ko4773741" title="Match ended" class="ts started" dv="1757073600000" df="H:MM"> 8:00</span></span><span id="t4773741" class="inprogress" title="Full Time"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/congo-dr-vs-south-sudan/jyg#4773741" title="South Sudan vs Congo DR" id="g4773741">South Sudan 
+          <score>
+           1 - 4
+          </score> Congo DR</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/fifaplus/" title="FIFA+" class="homech">FIFA+</a>, <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>, <a href="/channels/rtnc-dr-congo/" title="RTNC" class="">RTNC</a>, <a href="/channels/new-world-sport3/" title="New World Sport3" class="">New World Sport3</a>, <a href="/channels/sport-2-israel/" title="Sport 2" class="">Sport 2</a>
+         </div></td> 
+       </tr> 
+       <tr id="4773756" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell ft" title="Match ended">Live</span>
+          <div id="exp4773756" class="expand-events">
+           <span class="rbutton blueb clickable" onclick="loadEvents('4773756','44','23','2025-09-05 08:00:00','schedule')" title="Match events">+</span>
+          </div> <span class="timecell"><span id="ko4773756" title="Match ended" class="ts started" dv="1757073600000" df="H:MM"> 8:00</span></span><span id="t4773756" class="inprogress" title="Full Time"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/guinea-vs-somalia/1si#4773756" title="Somalia vs Guinea" id="g4773756">Somalia 
+          <score>
+           0 - 3
+          </score> Guinea</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/fifaplus/" title="FIFA+" class="homech">FIFA+</a>, <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>, <a href="/channels/rtg-guinea/" title="RTG" class="">RTG</a>, <a href="/channels/new-world-sport1/" title="New World Sport1" class="">New World Sport1</a>, <a href="/channels/fufa-tv/" title="FUFA TV" class="">FUFA TV</a>
+         </div></td> 
+       </tr> 
+       <tr id="4773752" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell ft" title="Match ended">Live</span>
+          <div id="exp4773752" class="expand-events">
+           <span class="rbutton blueb clickable" onclick="loadEvents('4773752','25','21','2025-09-05 09:00:00','schedule')" title="Match events">+</span>
+          </div> <span class="timecell"><span id="ko4773752" title="Match ended" class="ts started" dv="1757077200000" df="H:MM"> 9:00</span></span><span id="t4773752" class="inprogress" title="Full Time"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/gambia-vs-kenya/uq#4773752" title="Kenya vs Gambia" id="g4773752">Kenya 
+          <score>
+           1 - 3
+          </score> Gambia</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/match/gambia-vs-kenya/uq#4773752" style="color:#63897c">Available on-demand </a>
+         </div></td> 
+       </tr> 
+       <tr id="4773758" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell ft" title="Match ended">Live</span>
+          <div id="exp4773758" class="expand-events">
+           <span class="rbutton blueb clickable" onclick="loadEvents('4773758','36','30','2025-09-05 09:00:00','schedule')" title="Match events">+</span>
+          </div> <span class="timecell"><span id="ko4773758" title="Match ended" class="ts started" dv="1757077200000" df="H:MM"> 9:00</span></span><span id="t4773758" class="inprogress" title="Full Time"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/malawi-vs-namibia/1qf#4773758" title="Namibia vs Malawi" id="g4773758">Namibia 
+          <score>
+           1 - 2
+          </score> Malawi</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/match/malawi-vs-namibia/1qf#4773758" style="color:#63897c">Available on-demand </a>
+         </div></td> 
+       </tr> 
+       <tr id="4773738" class="matchrow livematch"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast">Live</span>
+          <div id="exp4773738" class="expand-events">
+           <span class="rbutton blueb clickable" onclick="loadEvents('4773738','15','5','2025-09-05 12:00:00','schedule')" title="Match events">+</span>
+          </div> <span class="timecell"><span id="ko4773738" title="Match ended" class="ts started" dv="1757088000000" df="H:MM">12:00</span></span><span id="t4773738" class="inprogress">67
+           <blink>
+            '
+           </blink></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/burkina-faso-vs-djibouti/69#4773738" title="Djibouti vs Burkina Faso" id="g4773738">Djibouti 
+          <score>
+           0 - 5
+          </score> Burkina Faso</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/fifaplus/" title="FIFA+" class="homech">FIFA+</a>, <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>, <a href="/channels/rtb/" title="RTB" class="">RTB</a>, <a href="/channels/new-world-sport1/" title="New World Sport1" class="">New World Sport1</a>, <a href="/channels/rtd/" title="RTD" class="">RTD</a>
+         </div></td> 
+       </tr> 
+       <tr id="5387532" class="matchrow livematch"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast">Live</span>
+          <div id="exp5387532" class="expand-events">
+           <span class="rbutton blueb clickable" onclick="loadEvents('5387532','12','48','2025-09-05 12:00:00','schedule')" title="Match events">+</span>
+          </div> <span class="timecell"><span id="ko5387532" title="Match ended" class="ts started" dv="1757088000000" df="H:MM">12:00</span></span><span id="t5387532" class="inprogress">65
+           <blink>
+            '
+           </blink></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/congo-vs-tanzania/1g6#5387532" title="Congo vs Tanzania" id="g5387532">Congo 
+          <score>
+           0 - 0
+          </score> Tanzania</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/fifaplus/" title="FIFA+" class="homech">FIFA+</a>, <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>, <a href="/channels/tele-congo/" title="Télé Congo" class="">Télé Congo</a>, <a href="/channels/new-world-sport3/" title="New World Sport3" class="">New World Sport3</a>, <a href="/channels/sport-klub-croatia/" title="Sportklub 1 Croatia" class="">Sportklub 1 Croatia</a>
+         </div></td> 
+       </tr> 
+       <tr id="4773755" class="matchrow livematch"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast">Live</span>
+          <div id="exp4773755" class="expand-events">
+           <span class="rbutton blueb clickable" onclick="loadEvents('4773755','51','35','2025-09-05 12:00:00','schedule')" title="Match events">+</span>
+          </div> <span class="timecell"><span id="ko4773755" title="Match ended" class="ts started" dv="1757088000000" df="H:MM">12:00</span></span><span id="t4773755" class="inprogress">68
+           <blink>
+            '
+           </blink></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/mozambique-vs-uganda/2xc#4773755" title="Uganda vs Mozambique" id="g4773755">Uganda 
+          <score>
+           1 - 0
+          </score> Mozambique</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/supersport-maximo/" title="SuperSport MaXimo 1" class="homech">SuperSport MaXimo 1</a>, <a href="/channels/dstv-now/" title="DStv Now (live stream available)" class="homech flag ministream">DStv Now</a>, <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>, <a href="/channels/tvm/" title="Televisão de Moçambique" class="">TVM</a>, <a href="/channels/supersport-maximo-360/" title="SuperSport MáXimo 360" class="">MáXimo 360</a>
+          <br><span class="grey"></span>
+         </div></td> 
+       </tr> 
+       <tr id="4773744" class="matchrow livematch"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast">Live</span>
+          <div id="exp4773744" class="expand-events">
+           <span class="rbutton blueb clickable" onclick="loadEvents('4773744','26','45','2025-09-05 12:00:00','schedule')" title="Match events">+</span>
+          </div> <span class="timecell"><span id="ko4773744" title="Match ended" class="ts started" dv="1757088000000" df="H:MM">12:00</span></span><span id="t4773744" class="inprogress">64
+           <blink>
+            '
+           </blink></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/lesotho-vs-south-africa/209#4773744" title="Lesotho vs South Africa" id="g4773744">Lesotho 
+          <score>
+           0 - 1
+          </score> South Africa</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/supersport-maximo-3/" title="SuperSport MáXimo 3 (live stream available)" class="homech flag ministream">SuperSport MáXimo 3</a>, <a href="/channels/dstv-now/" title="DStv Now (live stream available)" class="homech flag ministream">DStv Now</a>, <a href="/channels/supersport-action-africa/" title="SuperSport Action Africa" class="homech">SuperSport Action Africa</a>, <a href="/channels/supersport-ott-7/" title="SuperSport OTT 7" class="homech">SuperSport OTT 7</a>, <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>
+          <br><span class="grey"></span>
+         </div></td> 
+       </tr> 
+       <tr id="4773743" class="matchrow livematch"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast">Live</span>
+          <div id="exp4773743" class="expand-events">
+           <span class="rbutton blueb clickable" onclick="loadEvents('4773743','3','53','2025-09-05 12:00:00','schedule')" title="Match events">+</span>
+          </div> <span class="timecell"><span id="ko4773743" title="Match ended" class="ts started" dv="1757088000000" df="H:MM">12:00</span></span><span id="t4773743" class="inprogress">63
+           <blink>
+            '
+           </blink></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/benin-vs-zimbabwe/19t#4773743" title="Benin vs Zimbabwe" id="g4773743">Benin 
+          <score>
+           0 - 0
+          </score> Zimbabwe</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/fifaplus/" title="FIFA+" class="homech">FIFA+</a>, <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>, <a href="/channels/supersport-variety-3/" title="SuperSport Variety 3" class="">SuperSport Variety 3</a>, <a href="/channels/dstv-now-south-africa/" title="DStv App" class="">DStv App</a>, <a href="/channels/zbc-zimbabwe/" title="ZBC TV" class="">ZBC TV</a>
+         </div></td> 
+       </tr> 
+       <tr id="5143496" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast"></span>
+          <div id="exp5143496" class="expand-events"></div> <span class="timecell"><span id="ko5143496" title="Match ended" class="ts" dv="1757097900000" df="H:MM">14:45</span></span><span id="t5143496" class="inprogress"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/slovenia-vs-sweden/xkp#5143496" title="Slovenia vs Sweden" id="g5143496">Slovenia vs Sweden</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/dstv-now/" title="DStv Now (live stream available)" class="homech flag ministream">DStv Now</a>, <a href="/channels/supersport-football-plus-roa/" title="SuperSport Football Plus ROA (live stream available)" class="homech flag ministream">SuperSport Football Plus ROA</a>, <a href="/channels/supersport-variety-2/" title="SuperSport Variety 2" class="">SuperSport Variety 2</a>, <a href="/channels/dstv-now-south-africa/" title="DStv App" class="">DStv App</a>, <a href="/channels/supersport-football-plus-nigeria/" title="SuperSport Football Plus Nigeria" class="">SuperSport Football Plus Nigeria</a>
+          <br><span class="grey"></span>
+         </div></td> 
+       </tr> 
+       <tr id="5242448" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast"></span>
+          <div id="exp5242448" class="expand-events"></div> <span class="timecell"><span id="ko5242448" title="Match ended" class="ts" dv="1757097900000" df="H:MM">14:45</span></span><span id="t5242448" class="inprogress"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/croatia-vs-faroe-islands/jj7#5242448" title="Faroe Islands vs Croatia" id="g5242448">Faroe Islands vs Croatia</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/dstv-now/" title="DStv Now (live stream available)" class="homech flag ministream">DStv Now</a>, <a href="/channels/supersport-ott-2/" title="SuperSport OTT 2" class="homech">SS OTT 2</a>, <a href="/channels/dstv-now-nigeria/" title="DStv Now" class="">DStv Now</a>, <a href="/channels/dazn-europe/" title="DAZN Germany" class="">DAZN Germany</a>, <a href="/channels/dazn-switzerland/" title="DAZN Switzerland" class="">DAZN Switzerland</a>
+          <br><span class="grey"></span>
+         </div></td> 
+       </tr> 
+       <tr id="5242447" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast"></span>
+          <div id="exp5242447" class="expand-events"></div> <span class="timecell"><span id="ko5242447" title="Match ended" class="ts" dv="1757097900000" df="H:MM">14:45</span></span><span id="t5242447" class="inprogress"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/estonia-vs-italy/meu#5242447" title="Italy vs Estonia" id="g5242447">Italy vs Estonia</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/dstv-now/" title="DStv Now (live stream available)" class="homech flag ministream">DStv Now</a>, <a href="/channels/supersport-gotv-football/" title="SuperSport GOtv Football" class="homech">SuperSport GOtv Football</a>, <a href="/channels/supersport-maximo-360/" title="SuperSport MáXimo 360" class="">MáXimo 360</a>, <a href="/channels/dstv-now-south-africa/" title="DStv App" class="">DStv App</a>, <a href="/channels/supersport-football/" title="SuperSport Football" class="">SuperSport Football</a>
+          <br><span class="grey"></span>
+         </div></td> 
+       </tr> 
+       <tr id="5242446" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast"></span>
+          <div id="exp5242446" class="expand-events"></div> <span class="timecell"><span id="ko5242446" title="Match ended" class="ts" dv="1757097900000" df="H:MM">14:45</span></span><span id="t5242446" class="inprogress"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/france-vs-ukraine/rxh#5242446" title="Ukraine vs France" class="topmatch" id="g5242446">Ukraine vs France</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/supersport-maximo-2/" title="SuperSport MaXimo 2" class="homech">SuperSport MaXimo 2</a>, <a href="/channels/dstv-now/" title="DStv Now (live stream available)" class="homech flag ministream">DStv Now</a>, <a href="/channels/supersport-premier-league-roa/" title="SuperSport Premier League ROA (live stream available)" class="homech flag ministream">SuperSport Premier League ROA</a>, <a href="/channels/sport-24-extra/" title="Sport 24 Extra" class="">Sport 24 Extra</a>, <a href="/channels/supersport-premier-league/" title="SuperSport Premier League" class="">SuperSport Premier League</a>
+          <br><span class="grey"></span>
+         </div></td> 
+       </tr> 
+       <tr id="5242445" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast"></span>
+          <div id="exp5242445" class="expand-events"></div> <span class="timecell"><span id="ko5242445" title="Match ended" class="ts" dv="1757097900000" df="H:MM">14:45</span></span><span id="t5242445" class="inprogress"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/denmark-vs-scotland/pan#5242445" title="Denmark vs Scotland" id="g5242445">Denmark vs Scotland</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/supersport-maximo/" title="SuperSport MaXimo 1" class="homech">SuperSport MaXimo 1</a>, <a href="/channels/dstv-now/" title="DStv Now (live stream available)" class="homech flag ministream">DStv Now</a>, <a href="/channels/supersport-action-africa/" title="SuperSport Action Africa" class="homech">SuperSport Action Africa</a>, <a href="/channels/supersport-variety-3/" title="SuperSport Variety 3" class="">SuperSport Variety 3</a>, <a href="/channels/dstv-now-south-africa/" title="DStv App" class="">DStv App</a>
+          <br><span class="grey"></span>
+         </div></td> 
+       </tr> 
+       <tr id="5143501" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast"></span>
+          <div id="exp5143501" class="expand-events"></div> <span class="timecell"><span id="ko5143501" title="Match ended" class="ts" dv="1757097900000" df="H:MM">14:45</span></span><span id="t5143501" class="inprogress"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/czech-republic-vs-montenegro/nct#5143501" title="Montenegro vs Czech Republic" id="g5143501">Montenegro vs Czech Republic</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/dstv-now/" title="DStv Now (live stream available)" class="homech flag ministream">DStv Now</a>, <a href="/channels/supersport-variety-roa/" title="SuperSport Variety (live stream available)" class="homech flag ministream">SuperSport Variety</a>, <a href="/channels/supersport-variety-1/" title="SuperSport Variety" class="">SuperSport Variety</a>, <a href="/channels/dstv-now-south-africa/" title="DStv App" class="">DStv App</a>, <a href="/channels/dstv-now-nigeria/" title="DStv Now" class="">DStv Now</a>
+          <br><span class="grey"></span>
+         </div></td> 
+       </tr> 
+       <tr id="5143500" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast"></span>
+          <div id="exp5143500" class="expand-events"></div> <span class="timecell"><span id="ko5143500" title="Match ended" class="ts" dv="1757097900000" df="H:MM">14:45</span></span><span id="t5143500" class="inprogress"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/israel-vs-moldova/pvs#5143500" title="Moldova vs Israel" id="g5143500">Moldova vs Israel</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/dstv-now/" title="DStv Now (live stream available)" class="homech flag ministream">DStv Now</a>, <a href="/channels/supersport-ott-8/" title="SuperSport OTT 8" class="homech">SuperSport OTT 8</a>, <a href="/channels/dstv-now-nigeria/" title="DStv Now" class="">DStv Now</a>, <a href="/channels/dazn-europe/" title="DAZN Germany" class="">DAZN Germany</a>, <a href="/channels/dazn-switzerland/" title="DAZN Switzerland" class="">DAZN Switzerland</a>
+          <br><span class="grey"></span>
+         </div></td> 
+       </tr> 
+       <tr id="5143499" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast"></span>
+          <div id="exp5143499" class="expand-events"></div> <span class="timecell"><span id="ko5143499" title="Match ended" class="ts" dv="1757097900000" df="H:MM">14:45</span></span><span id="t5143499" class="inprogress"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/azerbaijan-vs-iceland/k29#5143499" title="Iceland vs Azerbaijan" id="g5143499">Iceland vs Azerbaijan</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/dstv-now/" title="DStv Now (live stream available)" class="homech flag ministream">DStv Now</a>, <a href="/channels/supersport-ott-5/" title="SuperSport OTT 5" class="homech">SuperSport OTT 5</a>, <a href="/channels/dstv-now-nigeria/" title="DStv Now" class="">DStv Now</a>, <a href="/channels/dazn-europe/" title="DAZN Germany" class="">DAZN Germany</a>, <a href="/channels/dazn-switzerland/" title="DAZN Switzerland" class="">DAZN Switzerland</a>
+          <br><span class="grey"></span>
+         </div></td> 
+       </tr> 
+       <tr id="5143498" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast"></span>
+          <div id="exp5143498" class="expand-events"></div> <span class="timecell"><span id="ko5143498" title="Match ended" class="ts" dv="1757097900000" df="H:MM">14:45</span></span><span id="t5143498" class="inprogress"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/belarus-vs-greece/jvw#5143498" title="Greece vs Belarus" id="g5143498">Greece vs Belarus</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/dstv-now/" title="DStv Now (live stream available)" class="homech flag ministream">DStv Now</a>, <a href="/channels/supersport-ott-3/" title="SuperSport OTT 3" class="homech">SuperSport OTT 3</a>, <a href="/channels/supersport-action/" title="SuperSport Action" class="">SuperSport Action</a>, <a href="/channels/dstv-now-south-africa/" title="DStv App" class="">DStv App</a>, <a href="/channels/dstv-now-nigeria/" title="DStv Now" class="">DStv Now</a>
+          <br><span class="grey"></span>
+         </div></td> 
+       </tr> 
+       <tr id="5143497" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast"></span>
+          <div id="exp5143497" class="expand-events"></div> <span class="timecell"><span id="ko5143497" title="Match ended" class="ts" dv="1757097900000" df="H:MM">14:45</span></span><span id="t5143497" class="inprogress"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/switzerland-vs-kosovo/1fpf#5143497" title="Switzerland vs Kosovo" id="g5143497">Switzerland vs Kosovo</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/supersport-maximo-3/" title="SuperSport MáXimo 3 (live stream available)" class="homech flag ministream">SuperSport MáXimo 3</a>, <a href="/channels/dstv-now/" title="DStv Now (live stream available)" class="homech flag ministream">DStv Now</a>, <a href="/channels/supersport-laliga-roa/" title="SuperSport Laliga ROA (live stream available)" class="homech flag ministream">SuperSport Laliga ROA</a>, <a href="/channels/supersport-gotv-laliga/" title="SuperSport GOtv LaLiga" class="homech">SuperSport GOtv LaLiga</a>, <a href="/channels/supersport-laliga/" title="SuperSport Laliga" class="">SuperSport Laliga</a>
+          <br><span class="grey"></span>
+         </div></td> 
+       </tr> 
+       <tr id="4773739" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast"></span>
+          <div id="exp4773739" class="expand-events"></div> <span class="timecell"><span id="ko4773739" title="Match ended" class="ts" dv="1757098800000" df="H:MM">15:00</span></span><span id="t4773739" class="inprogress"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/egypt-vs-ethiopia/i1#4773739" title="Egypt vs Ethiopia" id="g4773739">Egypt vs Ethiopia</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/fifaplus/" title="FIFA+" class="homech">FIFA+</a>, <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>, <a href="/channels/etv-ethiopia/" title="ETV Ethiopia" class="">ETV Ethiopia</a>, <a href="/channels/on-sport-egypt/" title="ON Time Sports" class="">ON Time Sports</a>, <a href="/channels/supersport-psl/" title="SuperSport PSL" class="">SuperSport PSL</a>
+         </div></td> 
+       </tr> 
+       <tr id="4773740" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast"></span>
+          <div id="exp4773740" class="expand-events"></div> <span class="timecell"><span id="ko4773740" title="Match ended" class="ts" dv="1757098800000" df="H:MM">15:00</span></span><span id="t4773740" class="inprogress"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/mauritania-vs-togo/2lm#4773740" title="Mauritania vs Togo" id="g4773740">Mauritania vs Togo</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/fifaplus/" title="FIFA+" class="homech">FIFA+</a>, <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>, <a href="/channels/tvt-togo/" title="TVT" class="">TVT</a>, <a href="/channels/new-world-sport1/" title="New World Sport1" class="">New World Sport1</a>, <a href="/channels/new-world-sportapp/" title="New World Sport App" class="">New World Sport App</a>
+         </div></td> 
+       </tr> 
+       <tr id="4773742" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast"></span>
+          <div id="exp4773742" class="expand-events"></div> <span class="timecell"><span id="ko4773742" title="Match ended" class="ts" dv="1757098800000" df="H:MM">15:00</span></span><span id="t4773742" class="inprogress"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/senegal-vs-sudan/2zm#4773742" title="Senegal vs Sudan" id="g4773742">Senegal vs Sudan</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/fifaplus/" title="FIFA+" class="homech">FIFA+</a>, <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>, <a href="/channels/rts-senegal/" title="RTS 1" class="">RTS 1</a>, <a href="/channels/rts-1-senegal/" title="RTS 2" class="">RTS 2</a>, <a href="/channels/rtnc-dr-congo/" title="RTNC" class="">RTNC</a>
+         </div></td> 
+       </tr> 
+       <tr id="4773751" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast"></span>
+          <div id="exp4773751" class="expand-events"></div> <span class="timecell"><span id="ko4773751" title="Match ended" class="ts" dv="1757098800000" df="H:MM">15:00</span></span><span id="t4773751" class="inprogress"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/morocco-vs-niger/201#4773751" title="Morocco vs Niger" id="g4773751">Morocco vs Niger</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/fifaplus/" title="FIFA+" class="homech">FIFA+</a>, <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>, <a href="/channels/arryadia-3/" title="Arryadia 3" class="">Arryadia 3</a>, <a href="/channels/tele-sahel/" title="Télé Sahel" class="">Télé Sahel</a>, <a href="/channels/al-aoula/" title="Al Aoula" class="">Al Aoula</a>
+         </div></td> 
+       </tr> 
+       <tr id="4773754" class="matchrow"> 
+        <td class="timecol"> 
+         <div class="meta"> <span class="livecell live" title="Live Broadcast"></span>
+          <div id="exp4773754" class="expand-events"></div> <span class="timecell"><span id="ko4773754" title="Match ended" class="ts" dv="1757098800000" df="H:MM">15:00</span></span><span id="t4773754" class="inprogress"></span> 
+         </div> <!-- meta --> </td> 
+        <td valign="top" id="match"> <a href="/match/burundi-vs-cote-divoire/68#4773754" title="Côte d'Ivoire vs Burundi" id="g4773754">Côte d'Ivoire vs Burundi</a></td> 
+        <td valign="top" id="channels">
+         <div class="mchannels disable-link"> <a href="/channels/fifaplus/" title="FIFA+" class="homech">FIFA+</a>, <a href="/channels/b-365/" title="Bet365" class="">Bet365</a>, <a href="/channels/new-world-sport2/" title="New World Sport2" class="">New World Sport2</a>, <a href="/channels/rtnb-tv/" title="RTNB TV" class="">RTNB TV</a>, <a href="/channels/nci/" title="NCI" class="">NCI</a>
+         </div></td> 
+       </tr> 
+      </tbody>
+     </table> 
+    </div> <!-- _live / _repeat  / _ondmand --> 
+    <script language="javascript">formatTimes('schedule');</script> 
+    <div class="promolink2">
+     <a href="/schedules/">More Matches »</a>
+    </div> <!-- LSTV-Responsive-Display-HomeMobile-1 --> 
+    <div class="adunit hide-desktop"> 
+     <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-5993370252466225" data-ad-slot="3110701928" data-ad-format="auto" data-full-width-responsive="true"></ins> 
+     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script> 
+    </div> 
+    <div class="r-section nopadding"> 
+     <h2 class="lpadding10">News</h2> 
+     <div class="home-news"> <a href="/news/528857/newcastles-burn-has-nothing-but-good-wishes-for-isak/" class="home-news-item"> <img loading="lazy" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528857-1-england-defender-dan-burn-speaks.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528857-1-england-defender-dan-burn-speaks.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="display:none;visibility:hidden;" alt="Newcastle's Burn has 'nothing but good wishes' for Isak" border="0" data-cfsrc="https://cdn.livesoccertv.com/tt/images/articles/528/528857-1-england-defender-dan-burn-speaks.jpg?q=75&amp;w=188" data-cfstyle="max-width: 100%; height: auto;">
+       <noscript>
+        <img loading="lazy" src="https://cdn.livesoccertv.com/tt/images/articles/528/528857-1-england-defender-dan-burn-speaks.jpg?q=75&amp;w=188" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528857-1-england-defender-dan-burn-speaks.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528857-1-england-defender-dan-burn-speaks.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="max-width: 100%; height: auto;" alt="Newcastle's Burn has 'nothing but good wishes' for Isak" border="0">
+       </noscript> <p class="news-item">Newcastle's Burn has 'nothing but good wishes' for Isak</p> </a> <a href="/news/528858/socceroos-edge-new-zealand-1-0-to-keep-unbeaten-streak-intact/" class="home-news-item"> <img loading="lazy" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528858-1-australias-max-balard-celebrates.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528858-1-australias-max-balard-celebrates.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="display:none;visibility:hidden;" alt="Socceroos edge New Zealand 1-0 to keep unbeaten streak intact" border="0" data-cfsrc="https://cdn.livesoccertv.com/tt/images/articles/528/528858-1-australias-max-balard-celebrates.jpg?q=75&amp;w=188" data-cfstyle="max-width: 100%; height: auto;">
+       <noscript>
+        <img loading="lazy" src="https://cdn.livesoccertv.com/tt/images/articles/528/528858-1-australias-max-balard-celebrates.jpg?q=75&amp;w=188" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528858-1-australias-max-balard-celebrates.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528858-1-australias-max-balard-celebrates.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="max-width: 100%; height: auto;" alt="Socceroos edge New Zealand 1-0 to keep unbeaten streak intact" border="0">
+       </noscript> <p class="news-item">Socceroos edge New Zealand 1-0 to keep unbeaten streak intact</p> </a> <a href="/news/528856/englands-stones-out-of-andorra-serbia-world-cup-qualifiers/" class="home-news-item"> <img loading="lazy" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528856-1-england-coach-thomas-tuchel-speaks.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528856-1-england-coach-thomas-tuchel-speaks.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="display:none;visibility:hidden;" alt="England's Stones out of Andorra, Serbia World Cup qualifiers" border="0" data-cfsrc="https://cdn.livesoccertv.com/tt/images/articles/528/528856-1-england-coach-thomas-tuchel-speaks.jpg?q=75&amp;w=188" data-cfstyle="max-width: 100%; height: auto;">
+       <noscript>
+        <img loading="lazy" src="https://cdn.livesoccertv.com/tt/images/articles/528/528856-1-england-coach-thomas-tuchel-speaks.jpg?q=75&amp;w=188" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528856-1-england-coach-thomas-tuchel-speaks.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528856-1-england-coach-thomas-tuchel-speaks.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="max-width: 100%; height: auto;" alt="England's Stones out of Andorra, Serbia World Cup qualifiers" border="0">
+       </noscript> <p class="news-item">England's Stones out of Andorra, Serbia World Cup qualifiers</p> </a> <a href="/news/528854/psgs-geyoro-joins-london-city-lionesses-for-reported-womens-world-record-143-mn/" class="home-news-item"> <img loading="lazy" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528854-1-france-midfielder-grace-geyoro-has.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528854-1-france-midfielder-grace-geyoro-has.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="display:none;visibility:hidden;" alt="PSG's Geyoro joins London City Lionesses for reported women's world record £1.43 mn" border="0" data-cfsrc="https://cdn.livesoccertv.com/tt/images/articles/528/528854-1-france-midfielder-grace-geyoro-has.jpg?q=75&amp;w=188" data-cfstyle="max-width: 100%; height: auto;">
+       <noscript>
+        <img loading="lazy" src="https://cdn.livesoccertv.com/tt/images/articles/528/528854-1-france-midfielder-grace-geyoro-has.jpg?q=75&amp;w=188" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528854-1-france-midfielder-grace-geyoro-has.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528854-1-france-midfielder-grace-geyoro-has.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="max-width: 100%; height: auto;" alt="PSG's Geyoro joins London City Lionesses for reported women's world record £1.43 mn" border="0">
+       </noscript> <p class="news-item">PSG's Geyoro joins London City Lionesses for reported women's world record £1.43 mn</p> </a> <a href="/news/528843/suriname-hold-panama-el-salvador-win-in-concacaf-world-cup-qualifying/" class="home-news-item"> <img loading="lazy" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528843-1-el-salvador-players-celebrate-after.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528843-1-el-salvador-players-celebrate-after.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="display:none;visibility:hidden;" alt="Suriname hold Panama, El Salvador win in CONCACAF World Cup qualifying" border="0" data-cfsrc="https://cdn.livesoccertv.com/tt/images/articles/528/528843-1-el-salvador-players-celebrate-after.jpg?q=75&amp;w=188" data-cfstyle="max-width: 100%; height: auto;">
+       <noscript>
+        <img loading="lazy" src="https://cdn.livesoccertv.com/tt/images/articles/528/528843-1-el-salvador-players-celebrate-after.jpg?q=75&amp;w=188" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528843-1-el-salvador-players-celebrate-after.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528843-1-el-salvador-players-celebrate-after.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="max-width: 100%; height: auto;" alt="Suriname hold Panama, El Salvador win in CONCACAF World Cup qualifying" border="0">
+       </noscript> <p class="news-item">Suriname hold Panama, El Salvador win in CONCACAF World Cup qualifying</p> </a> <a href="/news/528826/messi-hits-brace-as-uruguay-colombia-paraguay-seal-world-cup-spots/" class="home-news-item"> <img loading="lazy" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528826-1-uruguays-forward-fedrico-vinas-celebrates.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528826-1-uruguays-forward-fedrico-vinas-celebrates.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="display:none;visibility:hidden;" alt="Messi hits brace as Uruguay, Colombia, Paraguay seal World Cup spots" border="0" data-cfsrc="https://cdn.livesoccertv.com/tt/images/articles/528/528826-1-uruguays-forward-fedrico-vinas-celebrates.jpg?q=75&amp;w=188" data-cfstyle="max-width: 100%; height: auto;">
+       <noscript>
+        <img loading="lazy" src="https://cdn.livesoccertv.com/tt/images/articles/528/528826-1-uruguays-forward-fedrico-vinas-celebrates.jpg?q=75&amp;w=188" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528826-1-uruguays-forward-fedrico-vinas-celebrates.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528826-1-uruguays-forward-fedrico-vinas-celebrates.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="max-width: 100%; height: auto;" alt="Messi hits brace as Uruguay, Colombia, Paraguay seal World Cup spots" border="0">
+       </noscript> <p class="news-item">Messi hits brace as Uruguay, Colombia, Paraguay seal World Cup spots</p> </a> <a href="/news/528831/tuchel-faces-england-questions-as-world-cup-countdown-begins/" class="home-news-item"> <img loading="lazy" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528831-1-england-boss-thomas-tuchel.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528831-1-england-boss-thomas-tuchel.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="display:none;visibility:hidden;" alt="Tuchel faces England questions as World Cup countdown begins" border="0" data-cfsrc="https://cdn.livesoccertv.com/tt/images/articles/528/528831-1-england-boss-thomas-tuchel.jpg?q=75&amp;w=188" data-cfstyle="max-width: 100%; height: auto;">
+       <noscript>
+        <img loading="lazy" src="https://cdn.livesoccertv.com/tt/images/articles/528/528831-1-england-boss-thomas-tuchel.jpg?q=75&amp;w=188" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528831-1-england-boss-thomas-tuchel.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528831-1-england-boss-thomas-tuchel.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="max-width: 100%; height: auto;" alt="Tuchel faces England questions as World Cup countdown begins" border="0">
+       </noscript> <p class="news-item">Tuchel faces England questions as World Cup countdown begins</p> </a> <a href="/news/528823/uruguay-colombia-paraguay-qualify-for-2026-world-cup/" class="home-news-item"> <img loading="lazy" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528823-1-uruguays-forward-fedrico-vinas-celebrates.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528823-1-uruguays-forward-fedrico-vinas-celebrates.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="display:none;visibility:hidden;" alt="Uruguay, Colombia, Paraguay qualify for 2026 World Cup" border="0" data-cfsrc="https://cdn.livesoccertv.com/tt/images/articles/528/528823-1-uruguays-forward-fedrico-vinas-celebrates.jpg?q=75&amp;w=188" data-cfstyle="max-width: 100%; height: auto;">
+       <noscript>
+        <img loading="lazy" src="https://cdn.livesoccertv.com/tt/images/articles/528/528823-1-uruguays-forward-fedrico-vinas-celebrates.jpg?q=75&amp;w=188" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528823-1-uruguays-forward-fedrico-vinas-celebrates.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528823-1-uruguays-forward-fedrico-vinas-celebrates.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="max-width: 100%; height: auto;" alt="Uruguay, Colombia, Paraguay qualify for 2026 World Cup" border="0">
+       </noscript> <p class="news-item">Uruguay, Colombia, Paraguay qualify for 2026 World Cup</p> </a> <a href="/news/528820/argentinas-independiente-disqualified-from-copa-sudamericana-over-stadium-brawl/" class="home-news-item"> <img loading="lazy" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528820-1-a-fan-of-universidad-de.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528820-1-a-fan-of-universidad-de.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="display:none;visibility:hidden;" alt="Argentina's Independiente disqualified from Copa Sudamericana over stadium brawl" border="0" data-cfsrc="https://cdn.livesoccertv.com/tt/images/articles/528/528820-1-a-fan-of-universidad-de.jpg?q=75&amp;w=188" data-cfstyle="max-width: 100%; height: auto;">
+       <noscript>
+        <img loading="lazy" src="https://cdn.livesoccertv.com/tt/images/articles/528/528820-1-a-fan-of-universidad-de.jpg?q=75&amp;w=188" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528820-1-a-fan-of-universidad-de.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528820-1-a-fan-of-universidad-de.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="max-width: 100%; height: auto;" alt="Argentina's Independiente disqualified from Copa Sudamericana over stadium brawl" border="0">
+       </noscript> <p class="news-item">Argentina's Independiente disqualified from Copa Sudamericana over stadium brawl</p> </a> <a href="/news/528816/luis-suarez-apologizes-after-leagues-cup-spitting-incident/" class="home-news-item"> <img loading="lazy" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528816-1-inter-miamis-luis-suarez-has.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528816-1-inter-miamis-luis-suarez-has.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="display:none;visibility:hidden;" alt="Luis Suarez apologizes after Leagues Cup spitting incident" border="0" data-cfsrc="https://cdn.livesoccertv.com/tt/images/articles/528/528816-1-inter-miamis-luis-suarez-has.jpg?q=75&amp;w=188" data-cfstyle="max-width: 100%; height: auto;">
+       <noscript>
+        <img loading="lazy" src="https://cdn.livesoccertv.com/tt/images/articles/528/528816-1-inter-miamis-luis-suarez-has.jpg?q=75&amp;w=188" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528816-1-inter-miamis-luis-suarez-has.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528816-1-inter-miamis-luis-suarez-has.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="max-width: 100%; height: auto;" alt="Luis Suarez apologizes after Leagues Cup spitting incident" border="0">
+       </noscript> <p class="news-item">Luis Suarez apologizes after Leagues Cup spitting incident</p> </a> <a href="/news/528819/germany-lose-opening-world-cup-qualifier-as-spain-cruise/" class="home-news-item"> <img loading="lazy" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528819-1-germanys-david-raum-walks-away.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528819-1-germanys-david-raum-walks-away.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="display:none;visibility:hidden;" alt="Germany lose opening World Cup qualifier as Spain cruise" border="0" data-cfsrc="https://cdn.livesoccertv.com/tt/images/articles/528/528819-1-germanys-david-raum-walks-away.jpg?q=75&amp;w=188" data-cfstyle="max-width: 100%; height: auto;">
+       <noscript>
+        <img loading="lazy" src="https://cdn.livesoccertv.com/tt/images/articles/528/528819-1-germanys-david-raum-walks-away.jpg?q=75&amp;w=188" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528819-1-germanys-david-raum-walks-away.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528819-1-germanys-david-raum-walks-away.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="max-width: 100%; height: auto;" alt="Germany lose opening World Cup qualifier as Spain cruise" border="0">
+       </noscript> <p class="news-item">Germany lose opening World Cup qualifier as Spain cruise</p> </a> <a href="/news/528803/nagelsmann-slams-lack-of-emotion-in-germanys-loss-to-slovakia/" class="home-news-item"> <img loading="lazy" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528803-1-germany-coach-julian-nagelsmann-said.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528803-1-germany-coach-julian-nagelsmann-said.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="display:none;visibility:hidden;" alt="Nagelsmann slams 'lack of emotion' in Germany's loss to Slovakia" border="0" data-cfsrc="https://cdn.livesoccertv.com/tt/images/articles/528/528803-1-germany-coach-julian-nagelsmann-said.jpg?q=75&amp;w=188" data-cfstyle="max-width: 100%; height: auto;">
+       <noscript>
+        <img loading="lazy" src="https://cdn.livesoccertv.com/tt/images/articles/528/528803-1-germany-coach-julian-nagelsmann-said.jpg?q=75&amp;w=188" srcset="https://cdn.livesoccertv.com/tt/images/articles/528/528803-1-germany-coach-julian-nagelsmann-said.jpg?q=75&amp;w=634 634w, https://cdn.livesoccertv.com/tt/images/articles/528/528803-1-germany-coach-julian-nagelsmann-said.jpg?q=75&amp;w=188 188w" sizes="(max-width: 767px) 634px, 188px" style="max-width: 100%; height: auto;" alt="Nagelsmann slams 'lack of emotion' in Germany's loss to Slovakia" border="0">
+       </noscript> <p class="news-item">Nagelsmann slams 'lack of emotion' in Germany's loss to Slovakia</p> </a> 
+     </div> 
+     <div class="promolink2">
+      <a href="/news/">More News »</a>
+     </div> 
+    </div> 
+   </main><rightcol>
+    <script>if (window.innerWidth >= 769) { document.write("<div id='adngin-LSTV_300x600_ROS-0' style='margin:10px 0 0 9px;text-align:center;' align='center'></div>"); } </script>
+    <div class="moresports">
+     <h2 id="heading" style="margin-top:0;">Upcoming Top Matches »</h2><a style="color:#005782;text-decoration:none;" href="/match/germany-vs-northern-ireland/phk#5242451">
+      <table width="100%" border="0" celpadding="0" cellspacing="0" style="border-bottom:1px solid #ddd;padding:3px 0 3px 0;">
+       <tbody>
+        <tr>
+         <td width="20"><img border="0" hspace="5" alt="Germany" data-cfsrc="//cdn.livesoccertv.com/tt/images/flags/16/germany.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/flags/16/germany.png?q=75&amp;w=16" border="0" hspace="5" alt="Germany">
+          </noscript></td>
+         <td class="f13" width="34%" title="Germany">Germany</td>
+         <td class="small darkgrey" width="17%" align="center" title="Germany vs Northern Ireland"><span class="ts" dv="1757270700000" df="mmm d" style="text-align:center;">Sep 7</span><br><span class="ts" dv="1757270700000" df="H:MM">14:45</span></td>
+         <td align="right" class="f13" width="34%" title="Northern Ireland">Northern Ireland</td>
+         <td width="20"><img border="0" hspace="5" alt="Northern Ireland" data-cfsrc="//cdn.livesoccertv.com/tt/images/flags/16/northern-ireland.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/flags/16/northern-ireland.png?q=75&amp;w=16" border="0" hspace="5" alt="Northern Ireland">
+          </noscript></td>
+        </tr>
+       </tbody>
+      </table></a><a style="color:#005782;text-decoration:none;" href="/match/spain-vs-turkey/y9f#5242452">
+      <table width="100%" border="0" celpadding="0" cellspacing="0" style="border-bottom:1px solid #ddd;padding:3px 0 3px 0;">
+       <tbody>
+        <tr>
+         <td width="20"><img border="0" hspace="5" alt="Turkey" data-cfsrc="//cdn.livesoccertv.com/tt/images/flags/16/turkey.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/flags/16/turkey.png?q=75&amp;w=16" border="0" hspace="5" alt="Turkey">
+          </noscript></td>
+         <td class="f13" width="34%" title="Turkey">Turkey</td>
+         <td class="small darkgrey" width="17%" align="center" title="Turkey vs Spain"><span class="ts" dv="1757270700000" df="mmm d" style="text-align:center;">Sep 7</span><br><span class="ts" dv="1757270700000" df="H:MM">14:45</span></td>
+         <td align="right" class="f13" width="34%" title="Spain">Spain</td>
+         <td width="20"><img border="0" hspace="5" alt="Spain" data-cfsrc="//cdn.livesoccertv.com/tt/images/flags/16/spain.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/flags/16/spain.png?q=75&amp;w=16" border="0" hspace="5" alt="Spain">
+          </noscript></td>
+        </tr>
+       </tbody>
+      </table></a><a style="color:#005782;text-decoration:none;" href="/match/england-vs-serbia/pox#5143522">
+      <table width="100%" border="0" celpadding="0" cellspacing="0" style="border-bottom:1px solid #ddd;padding:3px 0 3px 0;">
+       <tbody>
+        <tr>
+         <td width="20"><img border="0" hspace="5" alt="Serbia" data-cfsrc="//cdn.livesoccertv.com/tt/images/flags/16/serbia.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/flags/16/serbia.png?q=75&amp;w=16" border="0" hspace="5" alt="Serbia">
+          </noscript></td>
+         <td class="f13" width="34%" title="Serbia">Serbia</td>
+         <td class="small darkgrey" width="17%" align="center" title="Serbia vs England"><span class="ts" dv="1757443500000" df="mmm d" style="text-align:center;">Sep 9</span><br><span class="ts" dv="1757443500000" df="H:MM">14:45</span></td>
+         <td align="right" class="f13" width="34%" title="England">England</td>
+         <td width="20"><img border="0" hspace="5" alt="England" data-cfsrc="//cdn.livesoccertv.com/tt/images/flags/16/england.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/flags/16/england.png?q=75&amp;w=16" border="0" hspace="5" alt="England">
+          </noscript></td>
+        </tr>
+       </tbody>
+      </table></a><a style="color:#005782;text-decoration:none;" href="/match/france-vs-iceland/mer#5242456">
+      <table width="100%" border="0" celpadding="0" cellspacing="0" style="border-bottom:1px solid #ddd;padding:3px 0 3px 0;">
+       <tbody>
+        <tr>
+         <td width="20"><img border="0" hspace="5" alt="France" data-cfsrc="//cdn.livesoccertv.com/tt/images/flags/16/france.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/flags/16/france.png?q=75&amp;w=16" border="0" hspace="5" alt="France">
+          </noscript></td>
+         <td class="f13" width="34%" title="France">France</td>
+         <td class="small darkgrey" width="17%" align="center" title="France vs Iceland"><span class="ts" dv="1757443500000" df="mmm d" style="text-align:center;">Sep 9</span><br><span class="ts" dv="1757443500000" df="H:MM">14:45</span></td>
+         <td align="right" class="f13" width="34%" title="Iceland">Iceland</td>
+         <td width="20"><img border="0" hspace="5" alt="Iceland" data-cfsrc="//cdn.livesoccertv.com/tt/images/flags/16/iceland.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/flags/16/iceland.png?q=75&amp;w=16" border="0" hspace="5" alt="Iceland">
+          </noscript></td>
+        </tr>
+       </tbody>
+      </table></a><a style="color:#005782;text-decoration:none;" href="/match/arsenal-vs-nottingham-forest/1drqg#5297192">
+      <table width="100%" border="0" celpadding="0" cellspacing="0" style="border-bottom:1px solid #ddd;padding:3px 0 3px 0;">
+       <tbody>
+        <tr>
+         <td width="20"><img border="0" hspace="5" alt="Arsenal" data-cfsrc="//cdn.livesoccertv.com/tt/images/teams/england/logos/arsenal.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/teams/england/logos/arsenal.png?q=75&amp;w=16" border="0" hspace="5" alt="Arsenal">
+          </noscript></td>
+         <td class="f13" width="34%" title="Arsenal">Arsenal</td>
+         <td class="small darkgrey" width="17%" align="center" title="Arsenal vs Nottingham Forest"><span class="ts" dv="1757763000000" df="mmm d" style="text-align:center;">Sep 13</span><br><span class="ts" dv="1757763000000" df="H:MM"> 7:30</span></td>
+         <td align="right" class="f13" width="34%" title="Nottingham Forest">Nottingham Forest</td>
+         <td width="20"><img border="0" hspace="5" alt="Nottingham Forest" data-cfsrc="//cdn.livesoccertv.com/tt/images/teams/england/logos/nottingham-forest.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/teams/england/logos/nottingham-forest.png?q=75&amp;w=16" border="0" hspace="5" alt="Nottingham Forest">
+          </noscript></td>
+        </tr>
+       </tbody>
+      </table></a><a style="color:#005782;text-decoration:none;" href="/match/real-madrid-vs-real-sociedad/2dlei#5320599">
+      <table width="100%" border="0" celpadding="0" cellspacing="0" style="border-bottom:1px solid #ddd;padding:3px 0 3px 0;">
+       <tbody>
+        <tr>
+         <td width="20"><img border="0" hspace="5" alt="Real Sociedad" data-cfsrc="//cdn.livesoccertv.com/tt/images/teams/spain/logos/real-sociedad-de-futbol.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/teams/spain/logos/real-sociedad-de-futbol.png?q=75&amp;w=16" border="0" hspace="5" alt="Real Sociedad">
+          </noscript></td>
+         <td class="f13" width="34%" title="Real Sociedad">Real Sociedad</td>
+         <td class="small darkgrey" width="17%" align="center" title="Real Sociedad vs Real Madrid"><span class="ts" dv="1757772900000" df="mmm d" style="text-align:center;">Sep 13</span><br><span class="ts" dv="1757772900000" df="H:MM">10:15</span></td>
+         <td align="right" class="f13" width="34%" title="Real Madrid">Real Madrid</td>
+         <td width="20"><img border="0" hspace="5" alt="Real Madrid" data-cfsrc="//cdn.livesoccertv.com/tt/images/teams/spain/logos/real-madrid.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/teams/spain/logos/real-madrid.png?q=75&amp;w=16" border="0" hspace="5" alt="Real Madrid">
+          </noscript></td>
+        </tr>
+       </tbody>
+      </table></a><a style="color:#005782;text-decoration:none;" href="/match/bayern-munchen-vs-hamburger-sv/19996#5303539">
+      <table width="100%" border="0" celpadding="0" cellspacing="0" style="border-bottom:1px solid #ddd;padding:3px 0 3px 0;">
+       <tbody>
+        <tr>
+         <td width="20"><img border="0" hspace="5" alt="Bayern München" data-cfsrc="//cdn.livesoccertv.com/tt/images/teams/germany/logos/bayern-munchen.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/teams/germany/logos/bayern-munchen.png?q=75&amp;w=16" border="0" hspace="5" alt="Bayern München">
+          </noscript></td>
+         <td class="f13" width="34%" title="Bayern München">Bayern München</td>
+         <td class="small darkgrey" width="17%" align="center" title="Bayern München vs Hamburger SV"><span class="ts" dv="1757781000000" df="mmm d" style="text-align:center;">Sep 13</span><br><span class="ts" dv="1757781000000" df="H:MM">12:30</span></td>
+         <td align="right" class="f13" width="34%" title="Hamburger SV">Hamburger SV</td>
+         <td width="20"><img border="0" hspace="5" alt="Hamburger SV" data-cfsrc="//cdn.livesoccertv.com/tt/images/teams/germany/logos/hamburger-sv.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/teams/germany/logos/hamburger-sv.png?q=75&amp;w=16" border="0" hspace="5" alt="Hamburger SV">
+          </noscript></td>
+        </tr>
+       </tbody>
+      </table></a><a style="color:#005782;text-decoration:none;" href="/match/chelsea-vs-brentford/268xl#5297187">
+      <table width="100%" border="0" celpadding="0" cellspacing="0" style="border-bottom:1px solid #ddd;padding:3px 0 3px 0;">
+       <tbody>
+        <tr>
+         <td width="20"><img border="0" hspace="5" alt="Brentford" data-cfsrc="//cdn.livesoccertv.com/tt/images/teams/england/logos/brentford.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/teams/england/logos/brentford.png?q=75&amp;w=16" border="0" hspace="5" alt="Brentford">
+          </noscript></td>
+         <td class="f13" width="34%" title="Brentford">Brentford</td>
+         <td class="small darkgrey" width="17%" align="center" title="Brentford vs Chelsea"><span class="ts" dv="1757790000000" df="mmm d" style="text-align:center;">Sep 13</span><br><span class="ts" dv="1757790000000" df="H:MM">15:00</span></td>
+         <td align="right" class="f13" width="34%" title="Chelsea">Chelsea</td>
+         <td width="20"><img border="0" hspace="5" alt="Chelsea" data-cfsrc="//cdn.livesoccertv.com/tt/images/teams/england/logos/chelsea.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/teams/england/logos/chelsea.png?q=75&amp;w=16" border="0" hspace="5" alt="Chelsea">
+          </noscript></td>
+        </tr>
+       </tbody>
+      </table></a><a style="color:#005782;text-decoration:none;" href="/match/burnley-vs-liverpool/17n44#5297189">
+      <table width="100%" border="0" celpadding="0" cellspacing="0" style="border-bottom:1px solid #ddd;padding:3px 0 3px 0;">
+       <tbody>
+        <tr>
+         <td width="20"><img border="0" hspace="5" alt="Burnley" data-cfsrc="//cdn.livesoccertv.com/tt/images/teams/england/logos/burnley.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/teams/england/logos/burnley.png?q=75&amp;w=16" border="0" hspace="5" alt="Burnley">
+          </noscript></td>
+         <td class="f13" width="34%" title="Burnley">Burnley</td>
+         <td class="small darkgrey" width="17%" align="center" title="Burnley vs Liverpool"><span class="ts" dv="1757854800000" df="mmm d" style="text-align:center;">Sep 14</span><br><span class="ts" dv="1757854800000" df="H:MM"> 9:00</span></td>
+         <td align="right" class="f13" width="34%" title="Liverpool">Liverpool</td>
+         <td width="20"><img border="0" hspace="5" alt="Liverpool" data-cfsrc="//cdn.livesoccertv.com/tt/images/teams/england/logos/liverpool.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/teams/england/logos/liverpool.png?q=75&amp;w=16" border="0" hspace="5" alt="Liverpool">
+          </noscript></td>
+        </tr>
+       </tbody>
+      </table></a><a style="color:#005782;text-decoration:none;" href="/match/manchester-city-vs-manchester-united/17zle#5297193">
+      <table width="100%" border="0" celpadding="0" cellspacing="0">
+       <tbody>
+        <tr>
+         <td width="20"><img border="0" hspace="5" alt="Manchester City" data-cfsrc="//cdn.livesoccertv.com/tt/images/teams/england/logos/manchester-city.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/teams/england/logos/manchester-city.png?q=75&amp;w=16" border="0" hspace="5" alt="Manchester City">
+          </noscript></td>
+         <td class="f13" width="34%" title="Manchester City">Manchester City</td>
+         <td class="small darkgrey" width="17%" align="center" title="Manchester City vs Manchester United"><span class="ts" dv="1757863800000" df="mmm d" style="text-align:center;">Sep 14</span><br><span class="ts" dv="1757863800000" df="H:MM">11:30</span></td>
+         <td align="right" class="f13" width="34%" title="Manchester United">Manchester United</td>
+         <td width="20"><img border="0" hspace="5" alt="Manchester United" data-cfsrc="//cdn.livesoccertv.com/tt/images/teams/england/logos/manchester-united.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/teams/england/logos/manchester-united.png?q=75&amp;w=16" border="0" hspace="5" alt="Manchester United">
+          </noscript></td>
+        </tr>
+       </tbody>
+      </table></a><a style="color:#005782;text-decoration:none;" href="/match/barcelona-vs-valencia/1b9e7#5320593">
+      <table width="100%" border="0" celpadding="0" cellspacing="0">
+       <tbody>
+        <tr>
+         <td width="20"><img border="0" hspace="5" alt="Barcelona" data-cfsrc="//cdn.livesoccertv.com/tt/images/teams/spain/logos/barcelona.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/teams/spain/logos/barcelona.png?q=75&amp;w=16" border="0" hspace="5" alt="Barcelona">
+          </noscript></td>
+         <td class="f13" width="34%" title="Barcelona">Barcelona</td>
+         <td class="small darkgrey" width="17%" align="center" title="Barcelona vs Valencia"><span class="ts" dv="1757876400000" df="mmm d" style="text-align:center;">Sep 14</span><br><span class="ts" dv="1757876400000" df="H:MM">15:00</span></td>
+         <td align="right" class="f13" width="34%" title="Valencia">Valencia</td>
+         <td width="20"><img border="0" hspace="5" alt="Valencia" data-cfsrc="//cdn.livesoccertv.com/tt/images/teams/spain/logos/valencia.png?q=75&amp;w=16" style="display:none;visibility:hidden;">
+          <noscript>
+           <img src="//cdn.livesoccertv.com/tt/images/teams/spain/logos/valencia.png?q=75&amp;w=16" border="0" hspace="5" alt="Valencia">
+          </noscript></td>
+        </tr>
+       </tbody>
+      </table></a>
+    </div>
+    <script> if (window.innerWidth >= 769) { document.write("<div id='adngin-LSTV_ROS_336x280-0' style='margin:30px 0 0 9px;' align='center'></div>"); } </script>
+    <style>.grecaptcha-badge { visibility: hidden; } /* replaced with Google T&C inside signup form for compliance */</style>
+    <div class="section_300red white"> 
+     <h2 style="margin-bottom:10px;">Newsletter Signup »</h2> 
+     <form id="sib-form" method="POST" action="https://eae10d2b.sibforms.com/serve/MUIEAJ8q6ZmleiucLZ0NjJhM2j7JurGXVYkwSNWIQfpA3fGip9w1jHgqoIbjXyX8ZPviK4WB1Y3_4mYYJjRfgwbSwpFUyGZ6utDzVPAm7iEzSN1Q0wBqEP8fHrD5MQSNwkaEtWAErlkgmAluxv6ZFdQyZ0EtSs_b-19lgwk8zfnilLGmtXAmUXG0nwGyexj17ZQCUv1om7-WdnFe"> 
+      <table cellspacing="0" cellpadding="0" border="0">
+       <tbody>
+        <tr>
+         <td width="45" class="medium white">Email: </td>
+         <td> <input class="email" size="12" type="text" id="EMAIL" name="EMAIL" autocomplete="off" placeholder="email address" data-required="true" required> </td>
+         <td style="padding:4px;"> 
+          <div class="g-recaptcha" data-sitekey="6LegB3ckAAAAAAl41_x8fFDHHMZcPOuS2_SAvYEw" data-callback="invisibleCaptchaCallback" data-size="invisible" onclick="executeCaptcha"></div> <button form="sib-form" type="submit" onclick="return checkSubscribeForm(this.form)">Submit</button> </td> 
+         <td><span id="whysignup" class="lightgrey tiny underline clickable" onclick="this.onclick = null;document.getElementById('EMAIL').onclick = null;document.getElementById('newsletter').style.display='block';">Why Signup?</span></td>
+        </tr> 
+        <tr>
+         <td colspan="4"> 
+          <div class="small lightgrey" style="padding:5px 0 0 0;">
+            This form is protected by reCAPTCHA.
+           <br> The Google <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a> and <a href="https://policies.google.com/terms" target="_blank">Terms of Service</a> apply. 
+          </div> </td>
+        </tr> 
+       </tbody>
+      </table> <span id="newsletter" style="display:none;"> <p class="bold">Live Soccer TV Newsletter</p> 
+       <ul class="small cleanlist"> 
+        <li class="flag item-white">Stay informed with our weekly list of live match TV schedules.</li> 
+        <li class="flag item-white">Plan your week ahead and don't miss a game of your favorite team!</li> 
+        <li class="flag item-white">100% spam free, published once a week (Thursday or Friday).</li> 
+       </ul> </span> 
+      <input type="text" name="email_address_check" value="" style="display:none !important"> 
+      <input type="hidden" name="locale" value="en"> 
+      <input type="hidden" name="html_type" value="simple"> 
+     </form> 
+    </div>
+    <div style="background-color:#f3f3f3;text-align:center;border:1px solid #ddd;padding:10px 3px 10px 3px;margin:10px;">
+     <a href="https://play.google.com/store/apps/details?id=com.livesoccertv&amp;paramLiveSoccerTV.TB" onclick="dataLayer.push({'event': 'custom_click','event_category': 'App','event_label': 'Android','link_position': 'rc'});" target="_blank"><img width="300" height="300" alt="Live Soccer TV App" data-cfsrc="//cdn.livesoccertv.com/images/app-screen.png" style="display:none;visibility:hidden;">
+      <noscript>
+       <img src="//cdn.livesoccertv.com/images/app-screen.png" width="300" height="300" alt="Live Soccer TV App">
+      </noscript></a>
+     <div class="osans f18" style="color:#034D72;padding-bottom:5px;">
+      Download the Live Soccer TV App for 
+      <br><a href="https://itunes.apple.com/us/app/live-soccer-tv-official-multi/id874726939?mt=8" onclick="ga('send','event','App','iOS','rc')" target="_blank"><span class="f30">iPhone</span></a> and <a href="https://play.google.com/store/apps/details?id=com.livesoccertv&amp;paramLiveSoccerTV.TB" onclick="ga('send','event','App','Android','rc')" target="_blank"><span class="f30">Android</span></a>
+     </div><a href="https://itunes.apple.com/us/app/live-soccer-tv-official-multi/id874726939?mt=8" onclick="dataLayer.push({'event': 'custom_click','event_category': 'App','event_label': 'iOS','link_position': 'rc'});" target="_blank"><img width="135" height="40" border="0" alt="Live Soccer TV App for iOS" data-cfsrc="//cdn.livesoccertv.com/images/icons/appstore40.png" style="display:none;visibility:hidden;">
+      <noscript>
+       <img src="//cdn.livesoccertv.com/images/icons/appstore40.png" width="135" height="40" border="0" alt="Live Soccer TV App for iOS">
+      </noscript></a><a href="https://play.google.com/store/apps/details?id=com.livesoccertv&amp;paramLiveSoccerTV.TB" onclick="dataLayer.push({'event': 'custom_click','event_category': 'Android','event_label': 'iOS','link_position': 'rc'});" target="_blank"><img width="135" height="40" border="0" style="display:none;visibility:hidden;" alt="Live Soccer TV App for Android" data-cfsrc="//cdn.livesoccertv.com/images/icons/googleplay40.png" data-cfstyle="padding-left:20px;">
+      <noscript>
+       <img src="//cdn.livesoccertv.com/images/icons/googleplay40.png" width="135" height="40" border="0" style="padding-left:20px;" alt="Live Soccer TV App for Android">
+      </noscript></a>
+    </div>
+   </rightcol> 
+   <footer> 
+    <div class="footer"> 
+     <div class="fblock hide-mobile"> 
+      <div class="fheader">
+       <a href="/competitions/">Competitions</a>
+      </div> 
+      <ul> 
+       <li><a href="/competitions/international/uefa-champions-league/" title="Champions League">Champions League</a></li>
+       <li><a href="/competitions/international/uefa-europa-league/" title="Europa League">Europa League</a></li>
+       <li><a href="/competitions/international/uefa-europa-conference-league/" title="Conference League">Conference League</a></li>
+       <li><a href="/competitions/england/premier-league/" title="England - Premier League">Premier League</a></li>
+       <li><a href="/competitions/spain/primera-division/" title="Spain - La Liga">La Liga</a></li>
+       <li><a href="/competitions/italy/serie-a/" title="Italy - Serie A">Serie A</a></li>
+       <li><a href="/competitions/germany/bundesliga/" title="Germany - Bundesliga">Bundesliga</a></li>
+       <li><a href="/competitions/france/ligue-1/" title="France - Ligue 1">Ligue 1</a></li>
+       <li><a href="/competitions/portugal/liga-sagres/" title="Portugal - Primeira Liga">Primeira Liga</a></li>
+       <li><a href="/competitions/italy/coppa-italia/" title="Italy - Coppa Italia">Coppa Italia</a></li>
+       <li><a href="/competitions/international/world-cup-qualifying/" title="World Cup Qualifying">World Cup Qualifying</a></li>
+       <li><a href="/competitions/international/fifa-u-20-world-cup/" title="FIFA U-20 World Cup">FIFA U-20 World Cup</a></li> 
+      </ul> 
+     </div> 
+     <div class="fblock  hide-mobile"> 
+      <div class="fheader">
+       <a href="/teams/">Teams</a>
+      </div> 
+      <ul> 
+       <li><a href="/teams/england/arsenal/" title="Arsenal FC">Arsenal</a></li>
+       <li><a href="/teams/england/chelsea/" title="Chelsea FC">Chelsea</a></li>
+       <li><a href="/teams/england/liverpool/" title="Liverpool FC">Liverpool</a></li>
+       <li><a href="/teams/england/manchester-city/" title="Manchester City FC">Manchester City</a></li>
+       <li><a href="/teams/england/manchester-united/" title="Manchester United FC">Manchester United</a></li>
+       <li><a href="/teams/england/tottenham-hotspur/" title="Tottenham Hotspur FC">Tottenham Hotspur</a></li>
+       <li><a href="/teams/england/everton/" title="Everton FC">Everton</a></li>
+       <li><a href="/teams/spain/barcelona/" title="FC Barcelona">Barcelona</a></li>
+       <li><a href="/teams/spain/real-madrid/" title="Real Madrid">Real Madrid</a></li>
+       <li><a href="/teams/spain/atletico-madrid/" title="Club Atlético de Madrid">Atlético Madrid</a></li>
+       <li><a href="/teams/italy/juventus/" title="Juventus F.C.">Juventus</a></li>
+       <li><a href="/teams/italy/inter-milan/" title="FC Internazionale Milano">Inter Milan</a></li>
+       <li><a href="/teams/italy/ac-milan/" title="AC Milan">AC Milan</a></li>
+       <li><a href="/teams/italy/napoli/" title="SSC Napoli">Napoli</a></li>
+       <li><a href="/teams/portugal/benfica-lisbon/" title="SL Benfica">Benfica</a></li>
+       <li><a href="/teams/portugal/fc-porto/" title="FC Porto">Porto</a></li>
+       <li><a href="/teams/germany/bayern-munchen/" title="FC Bayern München">Bayern München</a></li>
+       <li><a href="/teams/germany/borussia-dortmund/" title="BV Borussia 09 Dortmund">Borussia Dortmund</a></li>
+       <li><a href="/teams/france/psg/" title="Paris Saint-Germain FC">Paris Saint-Germain</a></li>
+       <li><a href="/teams/turkey/fenerbahce-sk/" title="Fenerbahçe SK">Fenerbahçe</a></li>
+       <li><a href="/teams/saudi-arabia/al-nasr/" title="Al Nassr FC">Al Nassr</a></li> 
+      </ul> 
+     </div> 
+     <div class="fblock  hide-mobile"> 
+      <div class="fheader">
+       <a href="/channels/">Channels</a>
+      </div> 
+      <ul>
+       <li><a href="/channels/azam-sports-2-hd/" title="Azam Sports 2 HD">Azam Sports 2 HD</a></li>
+       <li><a href="/channels/azam-sports-4-hd/" title="Azam Sports 4 HD">Azam Sports 4 HD</a></li>
+       <li><a href="/channels/azam-sports-hd-tanzania/" title="Azam Sports HD">Azam Sports HD</a></li>
+       <li><a href="/channels/dstv-now/" title="DStv Now">DStv Now</a></li>
+       <li><a href="/channels/espn-atlantic/" title="ESPN Africa">ESPN Africa</a></li>
+       <li><a href="/channels/espn2-africa/" title="ESPN2 Africa">ESPN2 Africa</a></li>
+       <li><a href="/channels/mbc-malawi/" title="MBC">MBC</a></li>
+       <li><a href="/channels/supersport-ott-2/" title="SuperSport OTT 2">SS OTT 2</a></li>
+       <li><a href="/channels/startimes-app/" title="StarTimes App">StarTimes App</a></li>
+       <li><a href="/channels/supersport-action-africa/" title="SuperSport Action Africa">SuperSport Action Af…</a></li>
+       <li><a href="/channels/supersport-blitz-roa/" title="SuperSport Blitz ROA">SuperSport Blitz ROA</a></li>
+       <li><a href="/channels/supersport-football-plus-roa/" title="SuperSport Football Plus ROA">SuperSport Football…</a></li>
+       <li><a href="/channels/supersport-gotv-football/" title="SuperSport GOtv Football">SuperSport GOtv Foot…</a></li>
+       <li><a href="/channels/supersport-gotv-laliga/" title="SuperSport GOtv LaLiga">SuperSport GOtv LaLi…</a></li>
+       <li><a href="/channels/supersport-grandstand-roa/" title="Supersport Grandstand ROA">Supersport Grandstan…</a></li>
+       <li><a href="/channels/supersport-laliga-roa/" title="SuperSport Laliga ROA">SuperSport Laliga RO…</a></li>
+       <li><a href="/channels/supersport-maximo/" title="SuperSport MaXimo 1">SuperSport MaXimo 1</a></li>
+       <li><a href="/channels/supersport-maximo-2/" title="SuperSport MaXimo 2">SuperSport MaXimo 2</a></li>
+       <li><a href="/channels/supersport-maximo-3/" title="SuperSport MáXimo 3">SuperSport MáXimo 3</a></li>
+       <li><a href="/channels/supersport-ott-3/" title="SuperSport OTT 3">SuperSport OTT 3</a></li>
+       <li><a href="/channels/supersport-ott-4/" title="SuperSport OTT 4">SuperSport OTT 4</a></li>
+       <li><a href="/channels/supersport-ott-5/" title="SuperSport OTT 5">SuperSport OTT 5</a></li>
+       <li><a href="/channels/supersport-ott-6/" title="SuperSport OTT 6">SuperSport OTT 6</a></li>
+       <li><a href="/channels/supersport-ott-7/" title="SuperSport OTT 7">SuperSport OTT 7</a></li>
+       <li><a href="/channels/supersport-ott-8/" title="SuperSport OTT 8">SuperSport OTT 8</a></li>
+       <li><a href="/channels/supersport-premier-league-roa/" title="SuperSport Premier League ROA">SuperSport Premier L…</a></li>
+       <li><a href="/channels/supersport-variety-roa/" title="SuperSport Variety">SuperSport Variety</a></li>
+       <li><a href="/channels/w-sport/" title="W-Sport">W-Sport</a></li>
+       <li><a href="/channels/zbc-2-tanzania/" title="ZBC 2 Tanzania">ZBC 2 Tanzania</a></li> 
+      </ul> 
+     </div> 
+     <div class="fblock fmatches hide-desktop"> 
+      <div class="fheader">
+       Upcoming Top Matches
+      </div> 
+      <div>
+       <span class="ts" dv="1757270700000" df="mmm d" style="text-align:center;">Sep 7</span> · <a href="/match/germany-vs-northern-ireland/phk#5242451">Germany - Northern Ireland</a>
+      </div>
+      <div>
+       <span class="ts" dv="1757270700000" df="mmm d" style="text-align:center;">Sep 7</span> · <a href="/match/spain-vs-turkey/y9f#5242452">Turkey - Spain</a>
+      </div>
+      <div>
+       <span class="ts" dv="1757443500000" df="mmm d" style="text-align:center;">Sep 9</span> · <a href="/match/england-vs-serbia/pox#5143522">Serbia - England</a>
+      </div>
+      <div>
+       <span class="ts" dv="1757443500000" df="mmm d" style="text-align:center;">Sep 9</span> · <a href="/match/france-vs-iceland/mer#5242456">France - Iceland</a>
+      </div>
+      <div>
+       <span class="ts" dv="1757763000000" df="mmm d" style="text-align:center;">Sep 13</span> · <a href="/match/arsenal-vs-nottingham-forest/1drqg#5297192">Arsenal - Nottingham Forest</a>
+      </div>
+      <div>
+       <span class="ts" dv="1757772900000" df="mmm d" style="text-align:center;">Sep 13</span> · <a href="/match/real-madrid-vs-real-sociedad/2dlei#5320599">Real Sociedad - Real Madrid</a>
+      </div>
+      <div>
+       <span class="ts" dv="1757781000000" df="mmm d" style="text-align:center;">Sep 13</span> · <a href="/match/bayern-munchen-vs-hamburger-sv/19996#5303539">Bayern München - Hamburger SV</a>
+      </div>
+      <div>
+       <span class="ts" dv="1757790000000" df="mmm d" style="text-align:center;">Sep 13</span> · <a href="/match/chelsea-vs-brentford/268xl#5297187">Brentford - Chelsea</a>
+      </div>
+      <div>
+       <span class="ts" dv="1757854800000" df="mmm d" style="text-align:center;">Sep 14</span> · <a href="/match/burnley-vs-liverpool/17n44#5297189">Burnley - Liverpool</a>
+      </div>
+      <div>
+       <span class="ts" dv="1757863800000" df="mmm d" style="text-align:center;">Sep 14</span> · <a href="/match/manchester-city-vs-manchester-united/17zle#5297193">Manchester City - Manchester United</a>
+      </div>
+      <div>
+       <span class="ts" dv="1757876400000" df="mmm d" style="text-align:center;">Sep 14</span> · <a href="/match/barcelona-vs-valencia/1b9e7#5320593">Barcelona - Valencia</a>
+      </div>
+      <div>
+       <span class="ts" dv="1758041100000" df="mmm d" style="text-align:center;">Sep 16</span> · <a href="/match/arsenal-vs-athletic-club/18opx#5385103">Athletic Club - Arsenal</a>
+      </div>
+      <div>
+       <span class="ts" dv="1758049200000" df="mmm d" style="text-align:center;">Sep 16</span> · <a href="/match/borussia-dortmund-vs-juventus/1klfw#5385104">Juventus - Borussia Dortmund</a>
+      </div>
+      <div>
+       <span class="ts" dv="1758049200000" df="mmm d" style="text-align:center;">Sep 16</span> · <a href="/match/real-madrid-vs-olympique-marseille/1d4hi#5385106">Real Madrid - Olympique Marseille</a>
+      </div>
+      <div>
+       <span class="ts" dv="1758135600000" df="mmm d" style="text-align:center;">Sep 17</span> · <a href="/match/liverpool-vs-atletico-madrid/1963f#5385112">Liverpool - Atlético Madrid</a>
+      </div> 
+      <div class="fsocial hide-desktop"> <span style="align-self:center;">Visit us</span> <a href="https://www.facebook.com/LiveSoccerTv.com" onclick="ga('send','event','Social','Facebook','Footer')" title="Live Soccer TV Facebook Page" target="_blank"><img width="24" height="24" border="0" alt="Follow Live Soccer TV on Facebook" data-cfsrc="https://cdn.livesoccertv.com/images/icons/facebook24.png" style="display:none;visibility:hidden;">
+        <noscript>
+         <img src="https://cdn.livesoccertv.com/images/icons/facebook24.png" width="24" height="24" border="0" alt="Follow Live Soccer TV on Facebook">
+        </noscript></a> <a href="https://twitter.com/livesoccertv" onclick="ga('send','event','Social','Twitter','Footer')" title="Live Soccer TV on Twitter" target="_blank"><img width="24" height="24" border="0" alt="Follow Live Soccer TV on Twitter" data-cfsrc="https://cdn.livesoccertv.com/images/icons/x24.png" style="display:none;visibility:hidden;">
+        <noscript>
+         <img src="https://cdn.livesoccertv.com/images/icons/x24.png" width="24" height="24" border="0" alt="Follow Live Soccer TV on Twitter">
+        </noscript></a> <a href="https://www.instagram.com/livesoccertv/?hl=en" onclick="ga('send','event','Social','Instagram','Footer')" title="Live Soccer TV on Instagram" target="_blank"><img width="24" height="24" border="0" alt="Follow Live Soccer TV on Instagram" data-cfsrc="https://cdn.livesoccertv.com/images/icons/instagram24.png" style="display:none;visibility:hidden;">
+        <noscript>
+         <img src="https://cdn.livesoccertv.com/images/icons/instagram24.png" width="24" height="24" border="0" alt="Follow Live Soccer TV on Instagram">
+        </noscript></a> 
+      </div> 
+     </div> 
+     <div class="fblock finfo"> 
+      <div class="fheader">
+       Live Soccer TV
+      </div> 
+      <ul> 
+       <li><a href="/women/">Women's Soccer</a></li> 
+       <li><a href="/app/">Live Soccer TV App</a></li> 
+       <li><a href="/widgets/">Widgets</a></li> 
+       <li><a href="/advertising/">Advertising</a></li> 
+       <li><a href="/privacy/">Privacy</a></li> 
+       <li><a href="/disclaimer/">Disclaimer</a></li> 
+       <li><a href="/careers/">Careers &amp; Internships</a></li> 
+       <li><a href="/providers/">Providers</a></li> 
+       <li><a href="/pubs/">Pubs</a></li> 
+       <li><a href="/links/">Recommended Websites</a></li> 
+       <li><a href="javascript:void(0);" onclick="adconsent('showGUI');">Cookie Settings</a></li> 
+       <li><a href="/contact/">Contact Us</a></li> 
+       <br> 
+       <li><a href="https://www.livesporttv.com">Live Sport on TV</a>:</li> 
+       <li><a href="https://www.livefootballtv.com">American Football</a></li> 
+       <li><a href="https://www.liverugbytv.com">Rugby</a></li> 
+       <li><a href="https://www.livecricketcentral.com">Cricket</a></li> 
+       <li><a href="https://www.livehockeytv.com">Hockey</a></li> 
+       <li><a href="https://www.livetennistv.com">Tennis</a></li> 
+       <li><a href="https://www.livefighttv.com">MMA / UFC</a></li> 
+      </ul> 
+      <br> 
+      <div class="fsocial hide-mobile"> <a href="https://www.facebook.com/LiveSoccerTv.com" onclick="ga('send','event','Social','Facebook','Footer')" title="Live Soccer TV Facebook Page" target="_blank"><img width="24" height="24" border="0" alt="Follow Live Soccer TV on Facebook" data-cfsrc="https://cdn.livesoccertv.com/images/icons/facebook24.png" style="display:none;visibility:hidden;">
+        <noscript>
+         <img src="https://cdn.livesoccertv.com/images/icons/facebook24.png" width="24" height="24" border="0" alt="Follow Live Soccer TV on Facebook">
+        </noscript></a> <a href="https://twitter.com/livesoccertv" onclick="ga('send','event','Social','Twitter','Footer')" title="Live Soccer TV on Twitter" target="_blank"><img width="24" height="24" border="0" alt="Follow Live Soccer TV on Twitter" data-cfsrc="https://cdn.livesoccertv.com/images/icons/x24.png" style="display:none;visibility:hidden;">
+        <noscript>
+         <img src="https://cdn.livesoccertv.com/images/icons/x24.png" width="24" height="24" border="0" alt="Follow Live Soccer TV on Twitter">
+        </noscript></a> <a href="https://www.instagram.com/livesoccertv/?hl=en" onclick="ga('send','event','Social','Instagram','Footer')" title="Live Soccer TV on Instagram" target="_blank"><img width="24" height="24" border="0" alt="Follow Live Soccer TV on Instagram" data-cfsrc="https://cdn.livesoccertv.com/images/icons/instagram24.png" style="display:none;visibility:hidden;">
+        <noscript>
+         <img src="https://cdn.livesoccertv.com/images/icons/instagram24.png" width="24" height="24" border="0" alt="Follow Live Soccer TV on Instagram">
+        </noscript></a> 
+      </div> 
+     </div> 
+    </div> <!-- footer --> 
+    <div align="center" style="padding:30px 0 50px 0;">
+     © 2005-2025 Live Soccer TV
+    </div> 
+   </footer> 
+   <div id="tz_offset"></div>
+   <script type="text/javascript">var d = new Date()var offset = -d.getTimezoneOffset()/60;	if (window.XMLHttpRequest) { // code for IE7+, Firefox, Chrome, Opera, Safari	xmlhttp=new XMLHttpRequest();} else { // code for IE6, IE5	xmlhttp=new ActiveXObject("Microsoft.XMLHTTP");}xmlhttp.onreadystatechange=function() {	if (xmlhttp.readyState==4 && xmlhttp.status==200) {		document.getElementById("tz_offset").innerHTML=xmlhttp.responseText;	}}// xmlhttp.open("GET","/include/tz_offset.php?tz_offset="+offset,true);// xmlhttp.send();</script>
+   <script language="javascript">formatTimes('')</script>
+   <div id="ccpa" style="background-color:#43606f;color:white;text-align:center;cursor:pointer;display: none;padding:5px;">
+    Do not share my personal information.
+   </div>
+   <script>if (window.adngin && window.adngin.adnginLoaderReady) { adconsent.ccpa("setUSPLink", "ccpa"); } else { window.addEventListener('adnginLoaderReady', function() { adconsent.ccpa("setUSPLink", "ccpa"); }); }</script>
+   <script>                  const menuContainer = document.getElementById("menu-container");    const lstvGrid = document.querySelector(".lstv-grid");    // Get the initial offset position of the menu for desktop version    const stickyMenuOffset = menuContainer.offsetTop;    // Function to update the menu position based on window width and scroll position    function updateMenuPosition() {        if (menuContainer) {            if (window.innerWidth >= 768) {                // For desktop version                if (window.pageYOffset >= stickyMenuOffset) {                    menuContainer.classList.add("sticky");                    lstvGrid.style.paddingTop = `${menuContainer.offsetHeight}px`;                    menuContainer.style.position = "fixed";                } else {                    menuContainer.classList.remove("sticky");                    lstvGrid.style.paddingTop = "0";                    menuContainer.style.position = "relative";                }                menuContainer.style.bottom = "auto"; // Reset bottom for desktop            } else {                // For mobile version                menuContainer.classList.remove("sticky");                lstvGrid.style.paddingTop = "0";                menuContainer.style.position = "fixed";                menuContainer.style.bottom = "0";            }        }    }    // Add event listeners for scroll and resize events    window.addEventListener("scroll", updateMenuPosition);    window.addEventListener("resize", updateMenuPosition);    // Call the updateMenuPosition function on page load to handle the initial state    updateMenuPosition();        document.addEventListener('DOMContentLoaded', function() {        // Select all menu items with dropdowns        const menuItems = document.querySelectorAll('.bottom-menu');        // Add click event listener to each menu item        menuItems.forEach(item => {            item.addEventListener('click', function(event) {                // Prevent the default action                //event.preventDefault();                //event.stopPropagation(); // Stop the click from bubbling up                // Toggle the 'open' class for the clicked menu item                const isOpen = this.classList.contains('open');                this.classList.toggle('open');                // Close other open dropdowns                menuItems.forEach(i => {                    if (i !== this) {                        i.classList.remove('open');                    }                });            });        });        // Close dropdown when clicking outside of the menu        document.addEventListener('click', function(event) {            const isClickInside = event.target.closest('.bottom-menu');                        if (!isClickInside) {                menuItems.forEach(item => item.classList.remove('open'));            }        });    });    const tabLinks = document.querySelectorAll('.r_livetabs a');tabLinks.forEach((link) => {	link.addEventListener('click', () => {		// Remove the 'r_active' class from all tab contents		document.querySelectorAll('.r_tab_content').forEach((content) => {			content.classList.remove('r_active');		});		// Hide all tab contents		const tabId = link.getAttribute('rel');		const tabContent = document.getElementById(tabId);		tabContent.classList.add('r_active');		// Remove the 'r_default_tab' class from all tab links		tabLinks.forEach((tabLink) => {			tabLink.classList.remove('r_default_tab');		});		// Add the 'r_default_tab' class to the clicked tab link		link.classList.add('r_default_tab');	});});window.addEventListener("scroll", function () {    var sections = document.getElementsByClassName("r-section");    var tabs = document.getElementsByClassName("r-tab");    if (sections.length === 0 || tabs.length === 0) {        return; // Exit the function if no sections or tabs are found    }            var currentSection = null;    var maxVisiblePercentage = 0;    for (var i = 0; i < sections.length; i++) {    var rect = sections[i].getBoundingClientRect();    var visiblePercentage = calculateVisiblePercentage(rect);    if (visiblePercentage > maxVisiblePercentage) {        maxVisiblePercentage = visiblePercentage;        currentSection = i;    }    }    for (var i = 0; i < tabs.length; i++) {    tabs[i].classList.remove("active");    }    if (currentSection !== null) {    tabs[currentSection].classList.add("active");    }});function calculateVisiblePercentage(rect) {    var windowHeight = window.innerHeight;    var visibleHeight = Math.min(rect.bottom, windowHeight) - Math.max(rect.top, 0);    return (visibleHeight / windowHeight) * 100;}function scrollToSection(sectionIndex) {    var sections = document.getElementsByClassName("r-section");    var targetSection = sections[sectionIndex];    window.scrollTo({    top: targetSection.offsetTop - 70, // Adjusting for the fixed header height    behavior: "smooth",    });}if (window.innerWidth >= 769) {        var recaptchaScript = document.createElement('script');    recaptchaScript.src = 'https://www.google.com/recaptcha/api.js?hl=en';    recaptchaScript.async = true;    recaptchaScript.defer = true;    document.body.appendChild(recaptchaScript);        var facebookScript = document.createElement('script');    facebookScript.async = true;    facebookScript.defer = true;    facebookScript.crossorigin = 'anonymous';    facebookScript.src = 'https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v18.0&appId=176868269103285';    document.body.appendChild(facebookScript);    }</script> 
+  </div><!-- lstv-grid -->
+  <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97a76f3319d494f5',t:'MTc1NzA5MzIxNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+ </body>
+</html>
